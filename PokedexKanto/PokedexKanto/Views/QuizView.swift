@@ -93,7 +93,7 @@ struct QuizView: View {
                     Menu {
                         Picker("Région", selection: $regionID) {
                             Text("Toutes les régions").tag("all")
-                            ForEach(Region.allCases) { Text($0.name).tag($0.rawValue) }
+                            ForEach(Region.allCases) { Text("\($0.name) (gén. \($0.generationNumber))").tag($0.rawValue) }
                         }
                     } label: {
                         Label(region?.name ?? "Toutes", systemImage: "map")

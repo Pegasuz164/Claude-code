@@ -1,10 +1,10 @@
-# Pokédex Kanto, Johto & Hoenn — app iOS (SwiftUI)
+# Pokédex national — app iOS (SwiftUI)
 
-Un Pokédex interactif, en français, des **386 Pokémon de Kanto (1re génération), Johto (2e génération) et Hoenn (3e génération)**.
+Un Pokédex interactif, en français, des **1025 Pokémon des 9 générations** : Kanto, Johto, Hoenn, Sinnoh, Unys, Kalos, Alola, Galar, Hisui et Paldea.
 
 ## Fonctionnalités
 
-- **Pokédex** : choix de la région (Toutes / Kanto / Johto / Hoenn), grille de cartes colorées selon le type, recherche par nom (français ou anglais) ou par numéro, filtres par type, tri (numéro, nom, puissance, poids, taille), bouton « Pokémon au hasard ».
+- **Pokédex** : choix de la région (Toutes, ou une région parmi les 10), grille de cartes colorées selon le type, recherche par nom (français ou anglais) ou par numéro, filtres par type, tri (numéro, nom, puissance, poids, taille), bouton « Pokémon au hasard ».
 - **Fiche détaillée** :
   - illustration officielle, avec bascule vers la **version chromatique** (shiny) ;
   - balayage gauche/droite ou flèches pour passer au Pokémon précédent/suivant ;
@@ -52,10 +52,10 @@ PokedexKanto/
 [PokeAPI/pokeapi](https://github.com/PokeAPI/pokeapi/tree/master/data/v2/csv) :
 
 ```bash
-python3 build_data.py <dossier_des_csv> PokedexKanto/Resources/pokemon.json 386
+python3 build_data.py <dossier_des_csv> PokedexKanto/Resources/pokemon.json 1025
 ```
 
-Le 3e argument est le dernier numéro inclus : `493` pour ajouter Sinnoh, etc. Pense alors à ajouter la région dans `Models/Region.swift`.
+Le 3e argument est le dernier numéro inclus. Si une nouvelle génération sort, mets à jour les CSV, relance le script avec le nouveau dernier numéro et ajoute la région dans `Models/Region.swift`.
 
 ## Crédits
 

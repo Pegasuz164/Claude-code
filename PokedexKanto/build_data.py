@@ -31,8 +31,9 @@ for r in rows('pokemon_abilities'):
 out=[]
 for i in range(1,LAST+1):
     s=str(i); sp=species[s]; p=pokemon[s]
+    cat=genus[s] if genus[s].startswith('Pokémon') else f"Pokémon {genus[s]}"
     txt=re.sub(r'[\s\u00ad\f]+',' ',flav[s][1]).strip()
-    out.append(dict(id=i,name=names[s],englishName=nameEn[s],category=genus[s],
+    out.append(dict(id=i,name=names[s],englishName=nameEn[s],category=cat,
       types=[TYPE_IDS[t] for _,t in sorted(types[s])],
       height=int(p['height'])/10, weight=int(p['weight'])/10,
       stats=stats[s],

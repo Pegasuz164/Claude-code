@@ -55,12 +55,7 @@ struct PokedexView: View {
         NavigationStack {
             ScrollView {
                 VStack(spacing: 12) {
-                    Picker("Région", selection: $region.animation(.snappy)) {
-                        Text("Toutes").tag(Region?.none)
-                        ForEach(Region.allCases) { Text($0.name).tag(Optional($0)) }
-                    }
-                    .pickerStyle(.segmented)
-                    .padding(.horizontal)
+                    RegionFilterBar(selection: $region)
 
                     TypeFilterBar(selection: $selectedType)
 
