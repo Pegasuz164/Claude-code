@@ -1,7 +1,7 @@
 import Foundation
 
 enum Region: String, CaseIterable, Identifiable {
-    case kanto, johto
+    case kanto, johto, hoenn
 
     var id: Self { self }
 
@@ -9,6 +9,7 @@ enum Region: String, CaseIterable, Identifiable {
         switch self {
         case .kanto: "Kanto"
         case .johto: "Johto"
+        case .hoenn: "Hoenn"
         }
     }
 
@@ -16,6 +17,7 @@ enum Region: String, CaseIterable, Identifiable {
         switch self {
         case .kanto: "1re génération"
         case .johto: "2e génération"
+        case .hoenn: "3e génération"
         }
     }
 
@@ -23,6 +25,7 @@ enum Region: String, CaseIterable, Identifiable {
         switch self {
         case .kanto: 1...151
         case .johto: 152...251
+        case .hoenn: 252...386
         }
     }
 
@@ -30,6 +33,7 @@ enum Region: String, CaseIterable, Identifiable {
         switch self {
         case .kanto: "1.circle.fill"
         case .johto: "2.circle.fill"
+        case .hoenn: "3.circle.fill"
         }
     }
 }
