@@ -47,34 +47,58 @@ struct CollectionView: View {
     private var progressCard: some View {
         let caught = store.caught.count
         let total = store.all.count
-        return HStack(spacing: 20) {
-            ZStack {
-                Circle().stroke(.red.opacity(0.15), lineWidth: 12)
-                Circle()
-                    .trim(from: 0, to: Double(caught) / Double(max(total, 1)))
-                    .stroke(.red.gradient, style: StrokeStyle(lineWidth: 12, lineCap: .round))
-                    .rotationEffect(.degrees(-90))
-                Text("\(Int((Double(caught) / Double(max(total, 1)) * 100).rounded())) %")
-                    .font(.headline.monospacedDigit())
-            }
-            .frame(width: 90, height: 90)
-            .animation(.spring, value: caught)
-
-            VStack(alignment: .leading, spacing: 6) {
-                Text("\(caught) / \(total)")
-                    .font(.title.bold().monospacedDigit())
-                Text("Pokémon capturés")
-                    .foregroundStyle(.secondary)
-                if caught == total {
-                    Label("Pokédex complet !", systemImage: "trophy.fill")
-                        .foregroundStyle(.orange)
-                        .font(.subheadline.bold())
+        let ratio = Double(caught) / Double(max(total, 1))
+        return VStack(spacing: 16) {
+            HStack(spacing: 20) {
+                ZStack {
+                    Circle().stroke(.red.opacity(0.15), lineWidth: 12)
+                    Circle()
+                        .trim(from: 0, to: ratio)
+                        .stroke(.red.gradient, style: StrokeStyle(lineWidth: 12, lineCap: .round))
+                        .rotationEffect(.degrees(-90))
+                    Text("\(Int((ratio * 100).rounded())) %")
+                        .font(.headline.monospacedDigit())
                 }
+                .frame(width: 90, height: 90)
+                .animation(.spring, value: caught)
+
+                VStack(alignment: .leading, spacing: 6) {
+                    Text("\(caught) / \(total)")
+                        .font(.title.bold().monospacedDigit())
+                    Text("Pokémon capturés")
+                        .foregroundStyle(.secondary)
+                    if caught == total {
+                        Label("Pokédex complet !", systemImage: "trophy.fill")
+                            .foregroundStyle(.orange)
+                            .font(.subheadline.bold())
+                    }
+                }
+                Spacer()
             }
-            Spacer()
+
+            ForEach(Region.allCases) { region in
+                regionProgress(region)
+            }
         }
         .padding()
         .background(Color(.secondarySystemGroupedBackground), in: RoundedRectangle(cornerRadius: 20, style: .continuous))
         .padding(.horizontal)
+    }
+
+    private func regionProgress(_ region: Region) -> some View {
+        let count = store.caught.filter { region.numbers.contains($0) }.count
+        let total = store.pokemon(in: region).count
+        return VStack(alignment: .leading, spacing: 4) {
+            HStack {
+                Label(region.name, systemImage: region.symbol)
+                    .font(.subheadline.bold())
+                Spacer()
+                Text("\(count) / \(total)")
+                    .font(.subheadline.monospacedDigit())
+                    .foregroundStyle(.secondary)
+            }
+            ProgressView(value: Double(count), total: Double(max(total, 1)))
+                .tint(.red)
+        }
     }
 }

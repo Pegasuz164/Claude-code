@@ -37,6 +37,10 @@ struct AboutSection: View {
                     infoTile("Nom anglais", pokemon.englishName, "globe.europe.africa")
                     infoTile("Taux de capture", "\(pokemon.captureRate) / 255", "circle.circle")
                 }
+                GridRow {
+                    infoTile("Région", pokemon.region.name, "map")
+                    infoTile("Génération", pokemon.region.generation, pokemon.region.symbol)
+                }
             }
 
             VStack(alignment: .leading, spacing: 10) {

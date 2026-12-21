@@ -11,7 +11,7 @@ struct EvolutionSection: View {
             if stages.count <= 1 {
                 ContentUnavailableView("Pas d'évolution",
                                        systemImage: "arrow.triangle.branch",
-                                       description: Text("\(pokemon.name) n'évolue pas parmi les Pokémon de Kanto."))
+                                       description: Text("\(pokemon.name) n'évolue pas parmi les Pokémon de Kanto et Johto."))
             } else {
                 ScrollView(.horizontal, showsIndicators: false) {
                     HStack(spacing: 8) {

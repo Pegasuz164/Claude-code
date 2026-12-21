@@ -1,19 +1,19 @@
-# Pokédex de Kanto — app iOS (SwiftUI)
+# Pokédex Kanto & Johto — app iOS (SwiftUI)
 
-Un Pokédex interactif, en français, des **151 Pokémon de Kanto**.
+Un Pokédex interactif, en français, des **251 Pokémon de Kanto (1re génération) et Johto (2e génération)**.
 
 ## Fonctionnalités
 
-- **Pokédex** : grille de cartes colorées selon le type, recherche par nom (français ou anglais) ou par numéro, filtres par type, tri (numéro, nom, puissance, poids, taille), bouton « Pokémon au hasard ».
+- **Pokédex** : choix de la région (Toutes / Kanto / Johto), grille de cartes colorées selon le type, recherche par nom (français ou anglais) ou par numéro, filtres par type, tri (numéro, nom, puissance, poids, taille), bouton « Pokémon au hasard ».
 - **Fiche détaillée** :
   - illustration officielle, avec bascule vers la **version chromatique** (shiny) ;
   - balayage gauche/droite ou flèches pour passer au Pokémon précédent/suivant ;
   - **Infos** : description du Pokédex, **lue à voix haute** (synthèse vocale française), taille, poids, talents (dont talent caché), taux de capture ;
   - **Stats** : barres animées et total ;
-  - **Évolutions** : chaîne complète (y compris les branches d'Évoli), touche un Pokémon pour y aller ;
+  - **Évolutions** : chaîne complète (y compris les branches d'Évoli), y compris les liens entre générations (Pichu → Pikachu, Nosferalto → Nostenfer, Évoli → Mentali/Noctali…), touche un Pokémon pour y aller ;
   - **Faiblesses** : faiblesses, résistances et immunités calculées à partir de la table des types.
-- **Quiz « Qui est-ce ? »** : devine le Pokémon d'après sa silhouette, avec score, série et record.
-- **Ma collection** : marque des Pokémon comme capturés ou favoris (aussi en maintenant le doigt sur une carte), avec la progression x / 151.
+- **Quiz « Qui est-ce ? »** : devine le Pokémon d'après sa silhouette, avec score, série et record, sur toutes les régions ou une seule.
+- **Ma collection** : marque des Pokémon comme capturés ou favoris (aussi en maintenant le doigt sur une carte), avec la progression globale et par région.
 - Retours haptiques, mode sombre, iPhone et iPad.
 
 Les données (noms, descriptions, stats, types, talents, évolutions) sont **intégrées à l'app**
@@ -52,10 +52,10 @@ PokedexKanto/
 [PokeAPI/pokeapi](https://github.com/PokeAPI/pokeapi/tree/master/data/v2/csv) :
 
 ```bash
-python3 build_data.py <dossier_des_csv> PokedexKanto/Resources/pokemon.json
+python3 build_data.py <dossier_des_csv> PokedexKanto/Resources/pokemon.json 251
 ```
 
-Ajoute un 3e argument pour aller plus loin : `251` (Johto), `386` (Hoenn), etc.
+Le 3e argument est le dernier numéro inclus : `386` pour ajouter Hoenn, etc. Pense alors à ajouter la région dans `Models/Region.swift`.
 
 ## Crédits
 

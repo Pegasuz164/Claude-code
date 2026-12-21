@@ -5722,5 +5722,3798 @@
   "captureRate": 45,
   "isLegendary": false,
   "isMythical": true
+ },
+ {
+  "id": 152,
+  "name": "Germignon",
+  "englishName": "Chikorita",
+  "category": "Pokémon Feuille",
+  "types": [
+   "grass"
+  ],
+  "height": 0.9,
+  "weight": 6.4,
+  "stats": {
+   "hp": 45,
+   "attack": 49,
+   "defense": 65,
+   "specialAttack": 49,
+   "specialDefense": 65,
+   "speed": 45
+  },
+  "abilities": [
+   {
+    "name": "Engrais",
+    "isHidden": false
+   },
+   {
+    "name": "Feuille Garde",
+    "isHidden": true
+   }
+  ],
+  "description": "Ce Pokémon est très docile et adore prendre des bains de soleil. Un parfum légèrement sucré émane de la feuille sur sa tête.",
+  "evolvesFrom": null,
+  "evolutionChain": 79,
+  "captureRate": 45,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 153,
+  "name": "Macronium",
+  "englishName": "Bayleef",
+  "category": "Pokémon Feuille",
+  "types": [
+   "grass"
+  ],
+  "height": 1.2,
+  "weight": 15.8,
+  "stats": {
+   "hp": 60,
+   "attack": 62,
+   "defense": 80,
+   "specialAttack": 63,
+   "specialDefense": 80,
+   "speed": 60
+  },
+  "abilities": [
+   {
+    "name": "Engrais",
+    "isHidden": false
+   },
+   {
+    "name": "Feuille Garde",
+    "isHidden": true
+   }
+  ],
+  "description": "L’arôme aux notes épicées qui émane de son cou possède des vertus stimulantes.",
+  "evolvesFrom": 152,
+  "evolutionChain": 79,
+  "captureRate": 45,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 154,
+  "name": "Méganium",
+  "englishName": "Meganium",
+  "category": "Pokémon Herbe",
+  "types": [
+   "grass"
+  ],
+  "height": 1.8,
+  "weight": 100.5,
+  "stats": {
+   "hp": 80,
+   "attack": 82,
+   "defense": 100,
+   "specialAttack": 83,
+   "specialDefense": 100,
+   "speed": 80
+  },
+  "abilities": [
+   {
+    "name": "Engrais",
+    "isHidden": false
+   },
+   {
+    "name": "Feuille Garde",
+    "isHidden": true
+   }
+  ],
+  "description": "L’arôme qui émane de ses pétales contient une substance qui calme les pulsions agressives.",
+  "evolvesFrom": 153,
+  "evolutionChain": 79,
+  "captureRate": 45,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 155,
+  "name": "Héricendre",
+  "englishName": "Cyndaquil",
+  "category": "Pokémon Souris Feu",
+  "types": [
+   "fire"
+  ],
+  "height": 0.5,
+  "weight": 7.9,
+  "stats": {
+   "hp": 39,
+   "attack": 52,
+   "defense": 43,
+   "specialAttack": 60,
+   "specialDefense": 50,
+   "speed": 65
+  },
+  "abilities": [
+   {
+    "name": "Brasier",
+    "isHidden": false
+   },
+   {
+    "name": "Torche",
+    "isHidden": true
+   }
+  ],
+  "description": "Les flammes qui émanent de son dos atteignent leur pic d’intensité lorsqu’il est en colère. Elles lui permettent ainsi d’intimider ses adversaires.",
+  "evolvesFrom": null,
+  "evolutionChain": 80,
+  "captureRate": 45,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 156,
+  "name": "Feurisson",
+  "englishName": "Quilava",
+  "category": "Pokémon Volcan",
+  "types": [
+   "fire"
+  ],
+  "height": 0.9,
+  "weight": 19.0,
+  "stats": {
+   "hp": 58,
+   "attack": 64,
+   "defense": 58,
+   "specialAttack": 80,
+   "specialDefense": 65,
+   "speed": 80
+  },
+  "abilities": [
+   {
+    "name": "Brasier",
+    "isHidden": false
+   },
+   {
+    "name": "Torche",
+    "isHidden": true
+   }
+  ],
+  "description": "La fourrure qui recouvre ce Pokémon est incombustible et peut résister à n’importe quelle attaque de feu.",
+  "evolvesFrom": 155,
+  "evolutionChain": 80,
+  "captureRate": 45,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 157,
+  "name": "Typhlosion",
+  "englishName": "Typhlosion",
+  "category": "Pokémon Volcan",
+  "types": [
+   "fire"
+  ],
+  "height": 1.7,
+  "weight": 79.5,
+  "stats": {
+   "hp": 78,
+   "attack": 84,
+   "defense": 78,
+   "specialAttack": 109,
+   "specialDefense": 85,
+   "speed": 100
+  },
+  "abilities": [
+   {
+    "name": "Brasier",
+    "isHidden": false
+   },
+   {
+    "name": "Torche",
+    "isHidden": true
+   }
+  ],
+  "description": "Quand sa colère atteint son paroxysme, son corps devient si chaud que tout ce qu’il touche s’enflamme instantanément.",
+  "evolvesFrom": 156,
+  "evolutionChain": 80,
+  "captureRate": 45,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 158,
+  "name": "Kaiminus",
+  "englishName": "Totodile",
+  "category": "Pokémon Mâchoire",
+  "types": [
+   "water"
+  ],
+  "height": 0.6,
+  "weight": 9.5,
+  "stats": {
+   "hp": 50,
+   "attack": 65,
+   "defense": 64,
+   "specialAttack": 44,
+   "specialDefense": 48,
+   "speed": 43
+  },
+  "abilities": [
+   {
+    "name": "Torrent",
+    "isHidden": false
+   },
+   {
+    "name": "Sans Limite",
+    "isHidden": true
+   }
+  ],
+  "description": "Ce Pokémon est très turbulent malgré sa petite taille. Dès qu’il voit quelque chose bouger, son premier réflexe est de mordre.",
+  "evolvesFrom": null,
+  "evolutionChain": 81,
+  "captureRate": 45,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 159,
+  "name": "Crocrodil",
+  "englishName": "Croconaw",
+  "category": "Pokémon Mâchoire",
+  "types": [
+   "water"
+  ],
+  "height": 1.1,
+  "weight": 25.0,
+  "stats": {
+   "hp": 65,
+   "attack": 80,
+   "defense": 80,
+   "specialAttack": 59,
+   "specialDefense": 63,
+   "speed": 58
+  },
+  "abilities": [
+   {
+    "name": "Torrent",
+    "isHidden": false
+   },
+   {
+    "name": "Sans Limite",
+    "isHidden": true
+   }
+  ],
+  "description": "Quand il perd un croc, un autre repousse aussitôt. Sa mâchoire en comporte donc 48 en permanence.",
+  "evolvesFrom": 158,
+  "evolutionChain": 81,
+  "captureRate": 45,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 160,
+  "name": "Aligatueur",
+  "englishName": "Feraligatr",
+  "category": "Pokémon Mâchoire",
+  "types": [
+   "water"
+  ],
+  "height": 2.3,
+  "weight": 88.8,
+  "stats": {
+   "hp": 85,
+   "attack": 105,
+   "defense": 100,
+   "specialAttack": 79,
+   "specialDefense": 83,
+   "speed": 78
+  },
+  "abilities": [
+   {
+    "name": "Torrent",
+    "isHidden": false
+   },
+   {
+    "name": "Sans Limite",
+    "isHidden": true
+   }
+  ],
+  "description": "D’ordinaire, ce Pokémon se déplace lentement, mais lorsqu’il s’agit de mordre sa proie, il attaque à la vitesse de l’éclair.",
+  "evolvesFrom": 159,
+  "evolutionChain": 81,
+  "captureRate": 45,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 161,
+  "name": "Fouinette",
+  "englishName": "Sentret",
+  "category": "Pokémon Espion",
+  "types": [
+   "normal"
+  ],
+  "height": 0.8,
+  "weight": 6.0,
+  "stats": {
+   "hp": 35,
+   "attack": 46,
+   "defense": 34,
+   "specialAttack": 35,
+   "specialDefense": 45,
+   "speed": 20
+  },
+  "abilities": [
+   {
+    "name": "Fuite",
+    "isHidden": false
+   },
+   {
+    "name": "Regard Vif",
+    "isHidden": false
+   },
+   {
+    "name": "Fouille",
+    "isHidden": true
+   }
+  ],
+  "description": "Quand il croise un ennemi, il tente de l’intimider en se dressant sur sa queue pour paraître plus grand qu’il ne l’est en réalité.",
+  "evolvesFrom": null,
+  "evolutionChain": 82,
+  "captureRate": 255,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 162,
+  "name": "Fouinar",
+  "englishName": "Furret",
+  "category": "Pokémon Allongé",
+  "types": [
+   "normal"
+  ],
+  "height": 1.8,
+  "weight": 32.5,
+  "stats": {
+   "hp": 85,
+   "attack": 76,
+   "defense": 64,
+   "specialAttack": 45,
+   "specialDefense": 55,
+   "speed": 90
+  },
+  "abilities": [
+   {
+    "name": "Fuite",
+    "isHidden": false
+   },
+   {
+    "name": "Regard Vif",
+    "isHidden": false
+   },
+   {
+    "name": "Fouille",
+    "isHidden": true
+   }
+  ],
+  "description": "Il est si souple et agile que même si l’on parvient à en attraper un, il peut aisément nous glisser entre les doigts et s’enfuir.",
+  "evolvesFrom": 161,
+  "evolutionChain": 82,
+  "captureRate": 90,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 163,
+  "name": "Hoothoot",
+  "englishName": "Hoothoot",
+  "category": "Pokémon Hibou",
+  "types": [
+   "normal",
+   "flying"
+  ],
+  "height": 0.7,
+  "weight": 21.2,
+  "stats": {
+   "hp": 60,
+   "attack": 30,
+   "defense": 30,
+   "specialAttack": 36,
+   "specialDefense": 56,
+   "speed": 50
+  },
+  "abilities": [
+   {
+    "name": "Insomnia",
+    "isHidden": false
+   },
+   {
+    "name": "Regard Vif",
+    "isHidden": false
+   },
+   {
+    "name": "Lentiteintée",
+    "isHidden": true
+   }
+  ],
+  "description": "Il donne l’heure avec exactitude. Certains peuples voient donc en lui une divinité de la sagesse, versée dans les lois immuables du monde.",
+  "evolvesFrom": null,
+  "evolutionChain": 83,
+  "captureRate": 255,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 164,
+  "name": "Noarfang",
+  "englishName": "Noctowl",
+  "category": "Pokémon Hibou",
+  "types": [
+   "normal",
+   "flying"
+  ],
+  "height": 1.6,
+  "weight": 40.8,
+  "stats": {
+   "hp": 100,
+   "attack": 50,
+   "defense": 50,
+   "specialAttack": 86,
+   "specialDefense": 96,
+   "speed": 70
+  },
+  "abilities": [
+   {
+    "name": "Insomnia",
+    "isHidden": false
+   },
+   {
+    "name": "Regard Vif",
+    "isHidden": false
+   },
+   {
+    "name": "Lentiteintée",
+    "isHidden": true
+   }
+  ],
+  "description": "Ses plumes d’une douceur exceptionnelle lui assurent un vol silencieux. Il peut ainsi surprendre facilement ses proies.",
+  "evolvesFrom": 163,
+  "evolutionChain": 83,
+  "captureRate": 90,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 165,
+  "name": "Coxy",
+  "englishName": "Ledyba",
+  "category": "Pokémon 5 Étoiles",
+  "types": [
+   "bug",
+   "flying"
+  ],
+  "height": 1.0,
+  "weight": 10.8,
+  "stats": {
+   "hp": 40,
+   "attack": 20,
+   "defense": 30,
+   "specialAttack": 40,
+   "specialDefense": 80,
+   "speed": 55
+  },
+  "abilities": [
+   {
+    "name": "Essaim",
+    "isHidden": false
+   },
+   {
+    "name": "Matinal",
+    "isHidden": false
+   },
+   {
+    "name": "Phobique",
+    "isHidden": true
+   }
+  ],
+  "description": "Ce Pokémon est si timide qu’il ne se déplace qu’en essaim. Il exprime ses émotions à l’aide d’odeurs.",
+  "evolvesFrom": null,
+  "evolutionChain": 84,
+  "captureRate": 255,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 166,
+  "name": "Coxyclaque",
+  "englishName": "Ledian",
+  "category": "Pokémon 5 Étoiles",
+  "types": [
+   "bug",
+   "flying"
+  ],
+  "height": 1.4,
+  "weight": 35.6,
+  "stats": {
+   "hp": 55,
+   "attack": 35,
+   "defense": 50,
+   "specialAttack": 55,
+   "specialDefense": 110,
+   "speed": 85
+  },
+  "abilities": [
+   {
+    "name": "Essaim",
+    "isHidden": false
+   },
+   {
+    "name": "Matinal",
+    "isHidden": false
+   },
+   {
+    "name": "Poing de Fer",
+    "isHidden": true
+   }
+  ],
+  "description": "Il puise sa force dans la lumière stellaire. Plus il y a d’étoiles dans le ciel, plus ses motifs dorsaux sont grands.",
+  "evolvesFrom": 165,
+  "evolutionChain": 84,
+  "captureRate": 90,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 167,
+  "name": "Mimigal",
+  "englishName": "Spinarak",
+  "category": "Pokémon Crache Fil",
+  "types": [
+   "bug",
+   "poison"
+  ],
+  "height": 0.5,
+  "weight": 8.5,
+  "stats": {
+   "hp": 40,
+   "attack": 60,
+   "defense": 40,
+   "specialAttack": 40,
+   "specialDefense": 40,
+   "speed": 30
+  },
+  "abilities": [
+   {
+    "name": "Essaim",
+    "isHidden": false
+   },
+   {
+    "name": "Insomnia",
+    "isHidden": false
+   },
+   {
+    "name": "Sniper",
+    "isHidden": true
+   }
+  ],
+  "description": "Il tisse une toile en utilisant un fil fin mais solide, puis attend tranquillement sa proie.",
+  "evolvesFrom": null,
+  "evolutionChain": 85,
+  "captureRate": 255,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 168,
+  "name": "Migalos",
+  "englishName": "Ariados",
+  "category": "Pokémon Long-Patte",
+  "types": [
+   "bug",
+   "poison"
+  ],
+  "height": 1.1,
+  "weight": 33.5,
+  "stats": {
+   "hp": 70,
+   "attack": 90,
+   "defense": 70,
+   "specialAttack": 60,
+   "specialDefense": 70,
+   "speed": 40
+  },
+  "abilities": [
+   {
+    "name": "Essaim",
+    "isHidden": false
+   },
+   {
+    "name": "Insomnia",
+    "isHidden": false
+   },
+   {
+    "name": "Sniper",
+    "isHidden": true
+   }
+  ],
+  "description": "Comme il peut sécréter du fil par l’arrière-train ou par la bouche, il est difficile de deviner de quel côté se trouve sa tête.",
+  "evolvesFrom": 167,
+  "evolutionChain": 85,
+  "captureRate": 90,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 169,
+  "name": "Nostenfer",
+  "englishName": "Crobat",
+  "category": "Pokémon Chovsouris",
+  "types": [
+   "poison",
+   "flying"
+  ],
+  "height": 1.8,
+  "weight": 75.0,
+  "stats": {
+   "hp": 85,
+   "attack": 90,
+   "defense": 80,
+   "specialAttack": 70,
+   "specialDefense": 80,
+   "speed": 130
+  },
+  "abilities": [
+   {
+    "name": "Attention",
+    "isHidden": false
+   },
+   {
+    "name": "Infiltration",
+    "isHidden": true
+   }
+  ],
+  "description": "Ses pattes arrière se sont muées en ailes. Ainsi doté de quatre membres pour voler, il se déplace avec une grande habileté et peut se faufiler dans les espaces exigus sans perdre en vélocité.",
+  "evolvesFrom": 42,
+  "evolutionChain": 17,
+  "captureRate": 90,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 170,
+  "name": "Loupio",
+  "englishName": "Chinchou",
+  "category": "Pokémon Poisson",
+  "types": [
+   "water",
+   "electric"
+  ],
+  "height": 0.5,
+  "weight": 12.0,
+  "stats": {
+   "hp": 75,
+   "attack": 38,
+   "defense": 38,
+   "specialAttack": 56,
+   "specialDefense": 56,
+   "speed": 67
+  },
+  "abilities": [
+   {
+    "name": "Absorbe-Volt",
+    "isHidden": false
+   },
+   {
+    "name": "Lumiattirance",
+    "isHidden": false
+   },
+   {
+    "name": "Absorbe-Eau",
+    "isHidden": true
+   }
+  ],
+  "description": "L’extrémité de ses deux antennes envoie des décharges électriques positives et négatives qui étourdissent les adversaires.",
+  "evolvesFrom": null,
+  "evolutionChain": 86,
+  "captureRate": 190,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 171,
+  "name": "Lanturn",
+  "englishName": "Lanturn",
+  "category": "Pokémon Lumière",
+  "types": [
+   "water",
+   "electric"
+  ],
+  "height": 1.2,
+  "weight": 22.5,
+  "stats": {
+   "hp": 125,
+   "attack": 58,
+   "defense": 58,
+   "specialAttack": 76,
+   "specialDefense": 76,
+   "speed": 67
+  },
+  "abilities": [
+   {
+    "name": "Absorbe-Volt",
+    "isHidden": false
+   },
+   {
+    "name": "Lumiattirance",
+    "isHidden": false
+   },
+   {
+    "name": "Absorbe-Eau",
+    "isHidden": true
+   }
+  ],
+  "description": "Il émet une lumière suffisamment intense pour aveugler ses proies. Une fois celles-ci immobilisées, il les avale tout rond.",
+  "evolvesFrom": 170,
+  "evolutionChain": 86,
+  "captureRate": 75,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 172,
+  "name": "Pichu",
+  "englishName": "Pichu",
+  "category": "Pokémon Minisouris",
+  "types": [
+   "electric"
+  ],
+  "height": 0.3,
+  "weight": 2.0,
+  "stats": {
+   "hp": 20,
+   "attack": 40,
+   "defense": 15,
+   "specialAttack": 35,
+   "specialDefense": 35,
+   "speed": 60
+  },
+  "abilities": [
+   {
+    "name": "Statik",
+    "isHidden": false
+   },
+   {
+    "name": "Paratonnerre",
+    "isHidden": true
+   }
+  ],
+  "description": "Il n’est pas encore très doué pour stocker l’électricité. Il lui arrive d’envoyer des décharges lorsqu’il est surpris ou qu’il se met à rire.",
+  "evolvesFrom": null,
+  "evolutionChain": 10,
+  "captureRate": 190,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 173,
+  "name": "Mélo",
+  "englishName": "Cleffa",
+  "category": "Pokémon Étoile",
+  "types": [
+   "fairy"
+  ],
+  "height": 0.3,
+  "weight": 3.0,
+  "stats": {
+   "hp": 50,
+   "attack": 25,
+   "defense": 28,
+   "specialAttack": 45,
+   "specialDefense": 55,
+   "speed": 15
+  },
+  "abilities": [
+   {
+    "name": "Joli Sourire",
+    "isHidden": false
+   },
+   {
+    "name": "Garde Magik",
+    "isHidden": false
+   },
+   {
+    "name": "Garde-Ami",
+    "isHidden": true
+   }
+  ],
+  "description": "Des rumeurs locales prétendent que Mélo apparaît souvent là où se sont écrasées des météorites.",
+  "evolvesFrom": null,
+  "evolutionChain": 14,
+  "captureRate": 150,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 174,
+  "name": "Toudoudou",
+  "englishName": "Igglybuff",
+  "category": "Pokémon Bouboule",
+  "types": [
+   "normal",
+   "fairy"
+  ],
+  "height": 0.3,
+  "weight": 1.0,
+  "stats": {
+   "hp": 90,
+   "attack": 30,
+   "defense": 15,
+   "specialAttack": 40,
+   "specialDefense": 20,
+   "speed": 15
+  },
+  "abilities": [
+   {
+    "name": "Joli Sourire",
+    "isHidden": false
+   },
+   {
+    "name": "Battant",
+    "isHidden": false
+   },
+   {
+    "name": "Garde-Ami",
+    "isHidden": true
+   }
+  ],
+  "description": "Ce Pokémon adore chanter, mais il n’est pas encore très doué. Il s’améliore progressivement si on le complimente suffisamment.",
+  "evolvesFrom": null,
+  "evolutionChain": 16,
+  "captureRate": 170,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 175,
+  "name": "Togepi",
+  "englishName": "Togepi",
+  "category": "Pokémon Balle Pic",
+  "types": [
+   "fairy"
+  ],
+  "height": 0.3,
+  "weight": 1.5,
+  "stats": {
+   "hp": 35,
+   "attack": 20,
+   "defense": 65,
+   "specialAttack": 40,
+   "specialDefense": 65,
+   "speed": 20
+  },
+  "abilities": [
+   {
+    "name": "Agitation",
+    "isHidden": false
+   },
+   {
+    "name": "Sérénité",
+    "isHidden": false
+   },
+   {
+    "name": "Chanceux",
+    "isHidden": true
+   }
+  ],
+  "description": "À cause de son apparence, beaucoup s’imaginent voir un œuf se mouvoir tout seul lorsqu’ils le croisent dans la nature. Son sourire candide possède des vertus apaisantes.",
+  "evolvesFrom": null,
+  "evolutionChain": 87,
+  "captureRate": 190,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 176,
+  "name": "Togetic",
+  "englishName": "Togetic",
+  "category": "Pokémon Bonheur",
+  "types": [
+   "fairy",
+   "flying"
+  ],
+  "height": 0.6,
+  "weight": 3.2,
+  "stats": {
+   "hp": 55,
+   "attack": 40,
+   "defense": 85,
+   "specialAttack": 80,
+   "specialDefense": 105,
+   "speed": 40
+  },
+  "abilities": [
+   {
+    "name": "Agitation",
+    "isHidden": false
+   },
+   {
+    "name": "Sérénité",
+    "isHidden": false
+   },
+   {
+    "name": "Chanceux",
+    "isHidden": true
+   }
+  ],
+  "description": "Je n’en ai jamais aperçu dans la nature. On dit qu’un Togepi épouse cette forme lorsqu’il reçoit la protection d’une personne qui le comprend. Il comble alors cette dernière de bonheur.",
+  "evolvesFrom": 175,
+  "evolutionChain": 87,
+  "captureRate": 75,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 177,
+  "name": "Natu",
+  "englishName": "Natu",
+  "category": "Pokémon Minoiseau",
+  "types": [
+   "psychic",
+   "flying"
+  ],
+  "height": 0.2,
+  "weight": 2.0,
+  "stats": {
+   "hp": 40,
+   "attack": 50,
+   "defense": 45,
+   "specialAttack": 70,
+   "specialDefense": 45,
+   "speed": 70
+  },
+  "abilities": [
+   {
+    "name": "Synchro",
+    "isHidden": false
+   },
+   {
+    "name": "Matinal",
+    "isHidden": false
+   },
+   {
+    "name": "Miroir Magik",
+    "isHidden": true
+   }
+  ],
+  "description": "Ce Pokémon picore les cactus en prenant soin d’éviter les bourgeons et les épines. Il doit faire des bonds pour se déplacer.",
+  "evolvesFrom": null,
+  "evolutionChain": 88,
+  "captureRate": 190,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 178,
+  "name": "Xatu",
+  "englishName": "Xatu",
+  "category": "Pokémon Mystique",
+  "types": [
+   "psychic",
+   "flying"
+  ],
+  "height": 1.5,
+  "weight": 15.0,
+  "stats": {
+   "hp": 65,
+   "attack": 75,
+   "defense": 70,
+   "specialAttack": 95,
+   "specialDefense": 70,
+   "speed": 95
+  },
+  "abilities": [
+   {
+    "name": "Synchro",
+    "isHidden": false
+   },
+   {
+    "name": "Matinal",
+    "isHidden": false
+   },
+   {
+    "name": "Miroir Magik",
+    "isHidden": true
+   }
+  ],
+  "description": "Capable de voir à la fois le passé et l’avenir, ce Pokémon mystérieux passe ses journées à observer la course du soleil.",
+  "evolvesFrom": 177,
+  "evolutionChain": 88,
+  "captureRate": 75,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 179,
+  "name": "Wattouat",
+  "englishName": "Mareep",
+  "category": "Pokémon Laine",
+  "types": [
+   "electric"
+  ],
+  "height": 0.6,
+  "weight": 7.8,
+  "stats": {
+   "hp": 55,
+   "attack": 40,
+   "defense": 40,
+   "specialAttack": 65,
+   "specialDefense": 45,
+   "speed": 35
+  },
+  "abilities": [
+   {
+    "name": "Statik",
+    "isHidden": false
+   },
+   {
+    "name": "Plus",
+    "isHidden": true
+   }
+  ],
+  "description": "Lorsque sa douce toison accumule de l’électricité statique, elle double de volume. Si on la touche, on reçoit une décharge.",
+  "evolvesFrom": null,
+  "evolutionChain": 89,
+  "captureRate": 235,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 180,
+  "name": "Lainergie",
+  "englishName": "Flaaffy",
+  "category": "Pokémon Laine",
+  "types": [
+   "electric"
+  ],
+  "height": 0.8,
+  "weight": 13.3,
+  "stats": {
+   "hp": 70,
+   "attack": 55,
+   "defense": 55,
+   "specialAttack": 80,
+   "specialDefense": 60,
+   "speed": 45
+  },
+  "abilities": [
+   {
+    "name": "Statik",
+    "isHidden": false
+   },
+   {
+    "name": "Plus",
+    "isHidden": true
+   }
+  ],
+  "description": "Lorsque sa toison est complètement chargée d’électricité, sa queue s’allume. Il projette des poils qui lancent une décharge à leur contact.",
+  "evolvesFrom": 179,
+  "evolutionChain": 89,
+  "captureRate": 120,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 181,
+  "name": "Pharamp",
+  "englishName": "Ampharos",
+  "category": "Pokémon Lumière",
+  "types": [
+   "electric"
+  ],
+  "height": 1.4,
+  "weight": 61.5,
+  "stats": {
+   "hp": 90,
+   "attack": 75,
+   "defense": 85,
+   "specialAttack": 115,
+   "specialDefense": 90,
+   "speed": 55
+  },
+  "abilities": [
+   {
+    "name": "Statik",
+    "isHidden": false
+   },
+   {
+    "name": "Plus",
+    "isHidden": true
+   }
+  ],
+  "description": "Le bout de sa queue brille si intensément qu’il est visible de très loin. Il sert de balise aux personnes égarées.",
+  "evolvesFrom": 180,
+  "evolutionChain": 89,
+  "captureRate": 45,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 182,
+  "name": "Joliflor",
+  "englishName": "Bellossom",
+  "category": "Pokémon Fleur",
+  "types": [
+   "grass"
+  ],
+  "height": 0.4,
+  "weight": 5.8,
+  "stats": {
+   "hp": 75,
+   "attack": 80,
+   "defense": 95,
+   "specialAttack": 90,
+   "specialDefense": 100,
+   "speed": 50
+  },
+  "abilities": [
+   {
+    "name": "Chlorophylle",
+    "isHidden": false
+   },
+   {
+    "name": "Cœur Soin",
+    "isHidden": true
+   }
+  ],
+  "description": "Il a quitté la forêt qui l’a vu naître et grandir pour former un groupe avec d’autres Joliflor. Quand il est excité, il se met à danser.",
+  "evolvesFrom": 44,
+  "evolutionChain": 18,
+  "captureRate": 45,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 183,
+  "name": "Marill",
+  "englishName": "Marill",
+  "category": "Pokémon Aquasouris",
+  "types": [
+   "water",
+   "fairy"
+  ],
+  "height": 0.4,
+  "weight": 8.5,
+  "stats": {
+   "hp": 70,
+   "attack": 20,
+   "defense": 50,
+   "specialAttack": 20,
+   "specialDefense": 50,
+   "speed": 40
+  },
+  "abilities": [
+   {
+    "name": "Isograisse",
+    "isHidden": false
+   },
+   {
+    "name": "Coloforce",
+    "isHidden": false
+   },
+   {
+    "name": "Herbivore",
+    "isHidden": true
+   }
+  ],
+  "description": "Sa queue à l’extrémité remplie d’huile fait office de flotteur et lui permet de nager dans les rapides sans problème.",
+  "evolvesFrom": 298,
+  "evolutionChain": 90,
+  "captureRate": 190,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 184,
+  "name": "Azumarill",
+  "englishName": "Azumarill",
+  "category": "Pokémon Aqualapin",
+  "types": [
+   "water",
+   "fairy"
+  ],
+  "height": 0.8,
+  "weight": 28.5,
+  "stats": {
+   "hp": 100,
+   "attack": 50,
+   "defense": 80,
+   "specialAttack": 60,
+   "specialDefense": 80,
+   "speed": 50
+  },
+  "abilities": [
+   {
+    "name": "Isograisse",
+    "isHidden": false
+   },
+   {
+    "name": "Coloforce",
+    "isHidden": false
+   },
+   {
+    "name": "Herbivore",
+    "isHidden": true
+   }
+  ],
+  "description": "S’il tend l’oreille en restant parfaitement immobile, il peut discerner ce qu’il y a au fond des fleuves les plus agités.",
+  "evolvesFrom": 183,
+  "evolutionChain": 90,
+  "captureRate": 75,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 185,
+  "name": "Simularbre",
+  "englishName": "Sudowoodo",
+  "category": "Pokémon Imitation",
+  "types": [
+   "rock"
+  ],
+  "height": 1.2,
+  "weight": 38.0,
+  "stats": {
+   "hp": 70,
+   "attack": 100,
+   "defense": 115,
+   "specialAttack": 30,
+   "specialDefense": 65,
+   "speed": 30
+  },
+  "abilities": [
+   {
+    "name": "Fermeté",
+    "isHidden": false
+   },
+   {
+    "name": "Tête de Roc",
+    "isHidden": false
+   },
+   {
+    "name": "Phobique",
+    "isHidden": true
+   }
+  ],
+  "description": "Il prend l’apparence d’un arbre pour éviter les attaques, mais il déteste l’eau et fuit la pluie.",
+  "evolvesFrom": 438,
+  "evolutionChain": 91,
+  "captureRate": 65,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 186,
+  "name": "Tarpaud",
+  "englishName": "Politoed",
+  "category": "Pokémon Grenouille",
+  "types": [
+   "water"
+  ],
+  "height": 1.1,
+  "weight": 33.9,
+  "stats": {
+   "hp": 90,
+   "attack": 75,
+   "defense": 75,
+   "specialAttack": 90,
+   "specialDefense": 100,
+   "speed": 70
+  },
+  "abilities": [
+   {
+    "name": "Absorbe-Eau",
+    "isHidden": false
+   },
+   {
+    "name": "Moiteur",
+    "isHidden": false
+   },
+   {
+    "name": "Crachin",
+    "isHidden": true
+   }
+  ],
+  "description": "Tarpaud commande les Ptitard et les Têtarte. Quand il hurle, ces derniers prennent peur et se cachent.",
+  "evolvesFrom": 61,
+  "evolutionChain": 26,
+  "captureRate": 45,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 187,
+  "name": "Granivol",
+  "englishName": "Hoppip",
+  "category": "Pokémon Pissenlit",
+  "types": [
+   "grass",
+   "flying"
+  ],
+  "height": 0.4,
+  "weight": 0.5,
+  "stats": {
+   "hp": 35,
+   "attack": 35,
+   "defense": 40,
+   "specialAttack": 35,
+   "specialDefense": 55,
+   "speed": 50
+  },
+  "abilities": [
+   {
+    "name": "Chlorophylle",
+    "isHidden": false
+   },
+   {
+    "name": "Feuille Garde",
+    "isHidden": false
+   },
+   {
+    "name": "Infiltration",
+    "isHidden": true
+   }
+  ],
+  "description": "On trouve des Granivol à peu près partout, car le vent les porte aux quatre coins du monde. Ils évitent toutefois les régions froides.",
+  "evolvesFrom": null,
+  "evolutionChain": 92,
+  "captureRate": 255,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 188,
+  "name": "Floravol",
+  "englishName": "Skiploom",
+  "category": "Pokémon Pissenlit",
+  "types": [
+   "grass",
+   "flying"
+  ],
+  "height": 0.6,
+  "weight": 1.0,
+  "stats": {
+   "hp": 55,
+   "attack": 45,
+   "defense": 50,
+   "specialAttack": 45,
+   "specialDefense": 65,
+   "speed": 80
+  },
+  "abilities": [
+   {
+    "name": "Chlorophylle",
+    "isHidden": false
+   },
+   {
+    "name": "Feuille Garde",
+    "isHidden": false
+   },
+   {
+    "name": "Infiltration",
+    "isHidden": true
+   }
+  ],
+  "description": "À l’arrivée du froid, sa fleur se referme et il devient incapable d’effectuer la photosynthèse. Il s’envole alors vers des contrées plus chaudes.",
+  "evolvesFrom": 187,
+  "evolutionChain": 92,
+  "captureRate": 120,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 189,
+  "name": "Cotovol",
+  "englishName": "Jumpluff",
+  "category": "Pokémon Pissenlit",
+  "types": [
+   "grass",
+   "flying"
+  ],
+  "height": 0.8,
+  "weight": 3.0,
+  "stats": {
+   "hp": 75,
+   "attack": 55,
+   "defense": 70,
+   "specialAttack": 55,
+   "specialDefense": 95,
+   "speed": 110
+  },
+  "abilities": [
+   {
+    "name": "Chlorophylle",
+    "isHidden": false
+   },
+   {
+    "name": "Feuille Garde",
+    "isHidden": false
+   },
+   {
+    "name": "Infiltration",
+    "isHidden": true
+   }
+  ],
+  "description": "Attention à ne pas inhaler ses spores de coton par inadvertance, car elles provoquent de la toux et des démangeaisons.",
+  "evolvesFrom": 188,
+  "evolutionChain": 92,
+  "captureRate": 45,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 190,
+  "name": "Capumain",
+  "englishName": "Aipom",
+  "category": "Pokémon Longqueue",
+  "types": [
+   "normal"
+  ],
+  "height": 0.8,
+  "weight": 11.5,
+  "stats": {
+   "hp": 55,
+   "attack": 70,
+   "defense": 55,
+   "specialAttack": 40,
+   "specialDefense": 55,
+   "speed": 85
+  },
+  "abilities": [
+   {
+    "name": "Fuite",
+    "isHidden": false
+   },
+   {
+    "name": "Ramassage",
+    "isHidden": false
+   },
+   {
+    "name": "Multi-Coups",
+    "isHidden": true
+   }
+  ],
+  "description": "Il est encore plus agile avec sa queue qu’avec ses mains, ce qui lui permet de vivre dans les grands arbres.",
+  "evolvesFrom": null,
+  "evolutionChain": 93,
+  "captureRate": 45,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 191,
+  "name": "Tournegrin",
+  "englishName": "Sunkern",
+  "category": "Pokémon Graine",
+  "types": [
+   "grass"
+  ],
+  "height": 0.3,
+  "weight": 1.8,
+  "stats": {
+   "hp": 30,
+   "attack": 30,
+   "defense": 30,
+   "specialAttack": 30,
+   "specialDefense": 30,
+   "speed": 30
+  },
+  "abilities": [
+   {
+    "name": "Chlorophylle",
+    "isHidden": false
+   },
+   {
+    "name": "Force Soleil",
+    "isHidden": false
+   },
+   {
+    "name": "Matinal",
+    "isHidden": true
+   }
+  ],
+  "description": "Il est très faible. Sa seule façon de se défendre est d’agiter désespérément ses feuilles.",
+  "evolvesFrom": null,
+  "evolutionChain": 94,
+  "captureRate": 235,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 192,
+  "name": "Héliatronc",
+  "englishName": "Sunflora",
+  "category": "Pokémon Soleil",
+  "types": [
+   "grass"
+  ],
+  "height": 0.8,
+  "weight": 8.5,
+  "stats": {
+   "hp": 75,
+   "attack": 75,
+   "defense": 55,
+   "specialAttack": 105,
+   "specialDefense": 85,
+   "speed": 30
+  },
+  "abilities": [
+   {
+    "name": "Chlorophylle",
+    "isHidden": false
+   },
+   {
+    "name": "Force Soleil",
+    "isHidden": false
+   },
+   {
+    "name": "Matinal",
+    "isHidden": true
+   }
+  ],
+  "description": "Les rayons du soleil lui donnant de l’énergie, il s’oriente toujours dans la direction de l’astre du jour.",
+  "evolvesFrom": 191,
+  "evolutionChain": 94,
+  "captureRate": 120,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 193,
+  "name": "Yanma",
+  "englishName": "Yanma",
+  "category": "Pokémon Translaile",
+  "types": [
+   "bug",
+   "flying"
+  ],
+  "height": 1.2,
+  "weight": 38.0,
+  "stats": {
+   "hp": 65,
+   "attack": 65,
+   "defense": 45,
+   "specialAttack": 75,
+   "specialDefense": 45,
+   "speed": 95
+  },
+  "abilities": [
+   {
+    "name": "Turbo",
+    "isHidden": false
+   },
+   {
+    "name": "Œil Composé",
+    "isHidden": false
+   },
+   {
+    "name": "Fouille",
+    "isHidden": true
+   }
+  ],
+  "description": "Ses grands yeux lui permettent de voir dans toutes les directions sans bouger la tête. Il repère ainsi ses adversaires et ses proies instantanément.",
+  "evolvesFrom": null,
+  "evolutionChain": 95,
+  "captureRate": 75,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 194,
+  "name": "Axoloto",
+  "englishName": "Wooper",
+  "category": "Pokémon Poisson",
+  "types": [
+   "water",
+   "ground"
+  ],
+  "height": 0.4,
+  "weight": 8.5,
+  "stats": {
+   "hp": 55,
+   "attack": 45,
+   "defense": 45,
+   "specialAttack": 25,
+   "specialDefense": 25,
+   "speed": 15
+  },
+  "abilities": [
+   {
+    "name": "Moiteur",
+    "isHidden": false
+   },
+   {
+    "name": "Absorbe-Eau",
+    "isHidden": false
+   },
+   {
+    "name": "Inconscient",
+    "isHidden": true
+   }
+  ],
+  "description": "Quand il se déplace sur la terre ferme, il recouvre son corps d’une membrane toxique et visqueuse.",
+  "evolvesFrom": null,
+  "evolutionChain": 96,
+  "captureRate": 255,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 195,
+  "name": "Maraiste",
+  "englishName": "Quagsire",
+  "category": "Pokémon Poisson",
+  "types": [
+   "water",
+   "ground"
+  ],
+  "height": 1.4,
+  "weight": 75.0,
+  "stats": {
+   "hp": 95,
+   "attack": 85,
+   "defense": 85,
+   "specialAttack": 65,
+   "specialDefense": 65,
+   "speed": 35
+  },
+  "abilities": [
+   {
+    "name": "Moiteur",
+    "isHidden": false
+   },
+   {
+    "name": "Absorbe-Eau",
+    "isHidden": false
+   },
+   {
+    "name": "Inconscient",
+    "isHidden": true
+   }
+  ],
+  "description": "C’est un Pokémon très distrait. Quand il nage, il se cogne souvent la tête sur les rochers dans les rivières ou sur les coques de bateaux.",
+  "evolvesFrom": 194,
+  "evolutionChain": 96,
+  "captureRate": 90,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 196,
+  "name": "Mentali",
+  "englishName": "Espeon",
+  "category": "Pokémon Soleil",
+  "types": [
+   "psychic"
+  ],
+  "height": 0.9,
+  "weight": 26.5,
+  "stats": {
+   "hp": 65,
+   "attack": 65,
+   "defense": 60,
+   "specialAttack": 130,
+   "specialDefense": 95,
+   "speed": 110
+  },
+  "abilities": [
+   {
+    "name": "Synchro",
+    "isHidden": false
+   },
+   {
+    "name": "Miroir Magik",
+    "isHidden": true
+   }
+  ],
+  "description": "Sa fourrure délicate détecte les vibrations de l’air. Il peut ainsi prédire la météo ou lire les pensées de ses ennemis.",
+  "evolvesFrom": 133,
+  "evolutionChain": 67,
+  "captureRate": 45,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 197,
+  "name": "Noctali",
+  "englishName": "Umbreon",
+  "category": "Pokémon Lune",
+  "types": [
+   "dark"
+  ],
+  "height": 1.0,
+  "weight": 27.0,
+  "stats": {
+   "hp": 95,
+   "attack": 65,
+   "defense": 110,
+   "specialAttack": 60,
+   "specialDefense": 130,
+   "speed": 65
+  },
+  "abilities": [
+   {
+    "name": "Synchro",
+    "isHidden": false
+   },
+   {
+    "name": "Attention",
+    "isHidden": true
+   }
+  ],
+  "description": "La lumière de la lune a modifié l’ADN d’Évoli, ce qui a donné naissance à ce Pokémon. Il reste tapi dans l’ombre, dans l’attente d’une proie.",
+  "evolvesFrom": 133,
+  "evolutionChain": 67,
+  "captureRate": 45,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 198,
+  "name": "Cornèbre",
+  "englishName": "Murkrow",
+  "category": "Pokémon Obscurité",
+  "types": [
+   "dark",
+   "flying"
+  ],
+  "height": 0.5,
+  "weight": 2.1,
+  "stats": {
+   "hp": 60,
+   "attack": 85,
+   "defense": 42,
+   "specialAttack": 85,
+   "specialDefense": 42,
+   "speed": 91
+  },
+  "abilities": [
+   {
+    "name": "Insomnia",
+    "isHidden": false
+   },
+   {
+    "name": "Chanceux",
+    "isHidden": false
+   },
+   {
+    "name": "Farceur",
+    "isHidden": true
+   }
+  ],
+  "description": "Cornèbre attire, puis abandonne dans les montagnes quiconque l’aperçoit et tente de le suivre.",
+  "evolvesFrom": null,
+  "evolutionChain": 97,
+  "captureRate": 30,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 199,
+  "name": "Roigada",
+  "englishName": "Slowking",
+  "category": "Pokémon Royal",
+  "types": [
+   "water",
+   "psychic"
+  ],
+  "height": 2.0,
+  "weight": 79.5,
+  "stats": {
+   "hp": 95,
+   "attack": 75,
+   "defense": 80,
+   "specialAttack": 100,
+   "specialDefense": 110,
+   "speed": 30
+  },
+  "abilities": [
+   {
+    "name": "Benêt",
+    "isHidden": false
+   },
+   {
+    "name": "Tempo Perso",
+    "isHidden": false
+   },
+   {
+    "name": "Régé-Force",
+    "isHidden": true
+   }
+  ],
+  "description": "D’une grande intelligence, il possède une excellente intuition et sait rester calme en toutes circonstances.",
+  "evolvesFrom": 79,
+  "evolutionChain": 33,
+  "captureRate": 70,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 200,
+  "name": "Feuforêve",
+  "englishName": "Misdreavus",
+  "category": "Pokémon Strident",
+  "types": [
+   "ghost"
+  ],
+  "height": 0.7,
+  "weight": 1.0,
+  "stats": {
+   "hp": 60,
+   "attack": 60,
+   "defense": 60,
+   "specialAttack": 85,
+   "specialDefense": 85,
+   "speed": 85
+  },
+  "abilities": [
+   {
+    "name": "Lévitation",
+    "isHidden": false
+   }
+  ],
+  "description": "Il adore mordre les gens et leur tirer les cheveux par surprise, juste pour voir leur réaction.",
+  "evolvesFrom": null,
+  "evolutionChain": 98,
+  "captureRate": 45,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 201,
+  "name": "Zarbi",
+  "englishName": "Unown",
+  "category": "Pokémon Symbolique",
+  "types": [
+   "psychic"
+  ],
+  "height": 0.5,
+  "weight": 5.0,
+  "stats": {
+   "hp": 48,
+   "attack": 72,
+   "defense": 48,
+   "specialAttack": 72,
+   "specialDefense": 48,
+   "speed": 48
+  },
+  "abilities": [
+   {
+    "name": "Lévitation",
+    "isHidden": false
+   }
+  ],
+  "description": "Ce Pokémon à l’apparence singulière existe sous moult formes. Je semble être le seul à penser que ces dernières rappellent un alphabet étranger.",
+  "evolvesFrom": null,
+  "evolutionChain": 99,
+  "captureRate": 225,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 202,
+  "name": "Qulbutoké",
+  "englishName": "Wobbuffet",
+  "category": "Pokémon Patient",
+  "types": [
+   "psychic"
+  ],
+  "height": 1.3,
+  "weight": 28.5,
+  "stats": {
+   "hp": 190,
+   "attack": 33,
+   "defense": 58,
+   "specialAttack": 33,
+   "specialDefense": 58,
+   "speed": 33
+  },
+  "abilities": [
+   {
+    "name": "Marque Ombre",
+    "isHidden": false
+   },
+   {
+    "name": "Télépathe",
+    "isHidden": true
+   }
+  ],
+  "description": "Ce Pokémon fait tout pour cacher sa queue noire. Certains en concluent, à tort, qu’elle renferme un secret.",
+  "evolvesFrom": 360,
+  "evolutionChain": 100,
+  "captureRate": 45,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 203,
+  "name": "Girafarig",
+  "englishName": "Girafarig",
+  "category": "Pokémon Long-Cou",
+  "types": [
+   "normal",
+   "psychic"
+  ],
+  "height": 1.5,
+  "weight": 41.5,
+  "stats": {
+   "hp": 70,
+   "attack": 80,
+   "defense": 65,
+   "specialAttack": 90,
+   "specialDefense": 65,
+   "speed": 85
+  },
+  "abilities": [
+   {
+    "name": "Attention",
+    "isHidden": false
+   },
+   {
+    "name": "Matinal",
+    "isHidden": false
+   },
+   {
+    "name": "Herbivore",
+    "isHidden": true
+   }
+  ],
+  "description": "Girafarig a une autre petite tête sur sa queue qui mord instinctivement les ennemis qui s’approchent par l’arrière.",
+  "evolvesFrom": null,
+  "evolutionChain": 101,
+  "captureRate": 60,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 204,
+  "name": "Pomdepik",
+  "englishName": "Pineco",
+  "category": "Pokémon Ver Caché",
+  "types": [
+   "bug"
+  ],
+  "height": 0.6,
+  "weight": 7.2,
+  "stats": {
+   "hp": 50,
+   "attack": 65,
+   "defense": 90,
+   "specialAttack": 35,
+   "specialDefense": 35,
+   "speed": 15
+  },
+  "abilities": [
+   {
+    "name": "Fermeté",
+    "isHidden": false
+   },
+   {
+    "name": "Envelocape",
+    "isHidden": true
+   }
+  ],
+  "description": "Il crache un liquide gluant pour coller de l’écorce sur son corps. Ce fluide durcit au contact de l’air.",
+  "evolvesFrom": null,
+  "evolutionChain": 102,
+  "captureRate": 190,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 205,
+  "name": "Foretress",
+  "englishName": "Forretress",
+  "category": "Pokémon Ver Caché",
+  "types": [
+   "bug",
+   "steel"
+  ],
+  "height": 1.2,
+  "weight": 125.8,
+  "stats": {
+   "hp": 75,
+   "attack": 90,
+   "defense": 140,
+   "specialAttack": 60,
+   "specialDefense": 60,
+   "speed": 40
+  },
+  "abilities": [
+   {
+    "name": "Fermeté",
+    "isHidden": false
+   },
+   {
+    "name": "Envelocape",
+    "isHidden": true
+   }
+  ],
+  "description": "Une énorme carapace aussi solide que l’acier protège son corps. Ce qui se trouve sous cette carapace est un mystère.",
+  "evolvesFrom": 204,
+  "evolutionChain": 102,
+  "captureRate": 75,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 206,
+  "name": "Insolourdo",
+  "englishName": "Dunsparce",
+  "category": "Pokémon Serpent",
+  "types": [
+   "normal"
+  ],
+  "height": 1.5,
+  "weight": 14.0,
+  "stats": {
+   "hp": 100,
+   "attack": 70,
+   "defense": 70,
+   "specialAttack": 65,
+   "specialDefense": 65,
+   "speed": 45
+  },
+  "abilities": [
+   {
+    "name": "Sérénité",
+    "isHidden": false
+   },
+   {
+    "name": "Fuite",
+    "isHidden": false
+   },
+   {
+    "name": "Phobique",
+    "isHidden": true
+   }
+  ],
+  "description": "S’il est repéré, il fuit en creusant un trou à l’aide de sa queue. Ses ailes lui permettent de léviter pendant quelques instants.",
+  "evolvesFrom": null,
+  "evolutionChain": 103,
+  "captureRate": 190,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 207,
+  "name": "Scorplane",
+  "englishName": "Gligar",
+  "category": "Pokémon Scorpivol",
+  "types": [
+   "ground",
+   "flying"
+  ],
+  "height": 1.1,
+  "weight": 64.8,
+  "stats": {
+   "hp": 65,
+   "attack": 75,
+   "defense": 105,
+   "specialAttack": 35,
+   "specialDefense": 65,
+   "speed": 85
+  },
+  "abilities": [
+   {
+    "name": "Hyper Cutter",
+    "isHidden": false
+   },
+   {
+    "name": "Voile Sable",
+    "isHidden": false
+   },
+   {
+    "name": "Vaccin",
+    "isHidden": true
+   }
+  ],
+  "description": "Il fend l’air et surprend sa proie en s’agrippant à son visage, puis il la pique avec son dard.",
+  "evolvesFrom": null,
+  "evolutionChain": 104,
+  "captureRate": 60,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 208,
+  "name": "Steelix",
+  "englishName": "Steelix",
+  "category": "Pokémon Serpenfer",
+  "types": [
+   "steel",
+   "ground"
+  ],
+  "height": 9.2,
+  "weight": 400.0,
+  "stats": {
+   "hp": 75,
+   "attack": 85,
+   "defense": 200,
+   "specialAttack": 55,
+   "specialDefense": 65,
+   "speed": 30
+  },
+  "abilities": [
+   {
+    "name": "Tête de Roc",
+    "isHidden": false
+   },
+   {
+    "name": "Fermeté",
+    "isHidden": false
+   },
+   {
+    "name": "Sans Limite",
+    "isHidden": true
+   }
+  ],
+  "description": "Ses mâchoires robustes lui permettent de se frayer un chemin à travers la pierre, et ses yeux de voir dans l’obscurité des souterrains.",
+  "evolvesFrom": 95,
+  "evolutionChain": 41,
+  "captureRate": 25,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 209,
+  "name": "Snubbull",
+  "englishName": "Snubbull",
+  "category": "Pokémon Fée",
+  "types": [
+   "fairy"
+  ],
+  "height": 0.6,
+  "weight": 7.8,
+  "stats": {
+   "hp": 60,
+   "attack": 80,
+   "defense": 50,
+   "specialAttack": 40,
+   "specialDefense": 40,
+   "speed": 30
+  },
+  "abilities": [
+   {
+    "name": "Intimidation",
+    "isHidden": false
+   },
+   {
+    "name": "Fuite",
+    "isHidden": false
+   },
+   {
+    "name": "Phobique",
+    "isHidden": true
+   }
+  ],
+  "description": "Ses grognements inspirent la peur chez ses adversaires. D’ordinaire, il aime la tranquillité et passe la moitié de ses journées à dormir.",
+  "evolvesFrom": null,
+  "evolutionChain": 105,
+  "captureRate": 190,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 210,
+  "name": "Granbull",
+  "englishName": "Granbull",
+  "category": "Pokémon Fée",
+  "types": [
+   "fairy"
+  ],
+  "height": 1.4,
+  "weight": 48.7,
+  "stats": {
+   "hp": 90,
+   "attack": 120,
+   "defense": 75,
+   "specialAttack": 60,
+   "specialDefense": 60,
+   "speed": 45
+  },
+  "abilities": [
+   {
+    "name": "Intimidation",
+    "isHidden": false
+   },
+   {
+    "name": "Pied Véloce",
+    "isHidden": false
+   },
+   {
+    "name": "Phobique",
+    "isHidden": true
+   }
+  ],
+  "description": "Quand il ouvre sa gueule imposante et montre ses énormes crocs, la majorité des Pokémon prennent la fuite.",
+  "evolvesFrom": 209,
+  "evolutionChain": 105,
+  "captureRate": 75,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 211,
+  "name": "Qwilfish",
+  "englishName": "Qwilfish",
+  "category": "Pokémon Bouboule",
+  "types": [
+   "water",
+   "poison"
+  ],
+  "height": 0.5,
+  "weight": 3.9,
+  "stats": {
+   "hp": 65,
+   "attack": 95,
+   "defense": 85,
+   "specialAttack": 55,
+   "specialDefense": 55,
+   "speed": 85
+  },
+  "abilities": [
+   {
+    "name": "Point Poison",
+    "isHidden": false
+   },
+   {
+    "name": "Glissade",
+    "isHidden": false
+   },
+   {
+    "name": "Intimidation",
+    "isHidden": true
+   }
+  ],
+  "description": "Les spécialistes de la pêche conseillent d’attraper les Qwilfish lorsqu’ils sont sans défense, après qu’ils ont projeté leurs épines empoisonnées.",
+  "evolvesFrom": null,
+  "evolutionChain": 106,
+  "captureRate": 45,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 212,
+  "name": "Cizayox",
+  "englishName": "Scizor",
+  "category": "Pokémon Pince",
+  "types": [
+   "bug",
+   "steel"
+  ],
+  "height": 1.8,
+  "weight": 118.0,
+  "stats": {
+   "hp": 70,
+   "attack": 130,
+   "defense": 100,
+   "specialAttack": 55,
+   "specialDefense": 80,
+   "speed": 65
+  },
+  "abilities": [
+   {
+    "name": "Essaim",
+    "isHidden": false
+   },
+   {
+    "name": "Technicien",
+    "isHidden": false
+   },
+   {
+    "name": "Light Metal",
+    "isHidden": true
+   }
+  ],
+  "description": "Son corps est fait d’acier. Il intimide ses ennemis en brandissant ses pinces, dont les motifs ressemblent à des yeux.",
+  "evolvesFrom": 123,
+  "evolutionChain": 58,
+  "captureRate": 25,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 213,
+  "name": "Caratroc",
+  "englishName": "Shuckle",
+  "category": "Pokémon Pourri",
+  "types": [
+   "bug",
+   "rock"
+  ],
+  "height": 0.6,
+  "weight": 20.5,
+  "stats": {
+   "hp": 20,
+   "attack": 10,
+   "defense": 230,
+   "specialAttack": 10,
+   "specialDefense": 230,
+   "speed": 5
+  },
+  "abilities": [
+   {
+    "name": "Fermeté",
+    "isHidden": false
+   },
+   {
+    "name": "Gloutonnerie",
+    "isHidden": false
+   },
+   {
+    "name": "Contestation",
+    "isHidden": true
+   }
+  ],
+  "description": "Il emmagasine des Baies dans sa carapace. Celles-ci se mélangent à ses fluides corporels et finissent par se transformer en jus délicieux.",
+  "evolvesFrom": null,
+  "evolutionChain": 107,
+  "captureRate": 190,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 214,
+  "name": "Scarhino",
+  "englishName": "Heracross",
+  "category": "Pokémon Unicorne",
+  "types": [
+   "bug",
+   "fighting"
+  ],
+  "height": 1.5,
+  "weight": 54.0,
+  "stats": {
+   "hp": 80,
+   "attack": 125,
+   "defense": 75,
+   "specialAttack": 40,
+   "specialDefense": 95,
+   "speed": 85
+  },
+  "abilities": [
+   {
+    "name": "Essaim",
+    "isHidden": false
+   },
+   {
+    "name": "Cran",
+    "isHidden": false
+   },
+   {
+    "name": "Impudence",
+    "isHidden": true
+   }
+  ],
+  "description": "Ce Pokémon robuste est très fier de sa corne, dont il se sert pour projeter ses ennemis en l’air d’un coup sec.",
+  "evolvesFrom": null,
+  "evolutionChain": 108,
+  "captureRate": 45,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 215,
+  "name": "Farfuret",
+  "englishName": "Sneasel",
+  "category": "Pokémon Grifacérée",
+  "types": [
+   "dark",
+   "ice"
+  ],
+  "height": 0.9,
+  "weight": 28.0,
+  "stats": {
+   "hp": 55,
+   "attack": 95,
+   "defense": 55,
+   "specialAttack": 35,
+   "specialDefense": 75,
+   "speed": 115
+  },
+  "abilities": [
+   {
+    "name": "Attention",
+    "isHidden": false
+   },
+   {
+    "name": "Regard Vif",
+    "isHidden": false
+   },
+   {
+    "name": "Pickpocket",
+    "isHidden": true
+   }
+  ],
+  "description": "Ces Pokémon rusés agissent parfois à deux pour voler des Œufs : l’un d’eux fait diversion, pendant que l’autre commet le méfait.",
+  "evolvesFrom": null,
+  "evolutionChain": 109,
+  "captureRate": 60,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 216,
+  "name": "Teddiursa",
+  "englishName": "Teddiursa",
+  "category": "Pokémon Mini Ours",
+  "types": [
+   "normal"
+  ],
+  "height": 0.6,
+  "weight": 8.8,
+  "stats": {
+   "hp": 60,
+   "attack": 80,
+   "defense": 50,
+   "specialAttack": 50,
+   "specialDefense": 50,
+   "speed": 40
+  },
+  "abilities": [
+   {
+    "name": "Ramassage",
+    "isHidden": false
+   },
+   {
+    "name": "Pied Véloce",
+    "isHidden": false
+   },
+   {
+    "name": "Cherche Miel",
+    "isHidden": true
+   }
+  ],
+  "description": "Quand il est anxieux, il lèche ses pattes qui sont constamment couvertes de miel, et retrouve le sourire.",
+  "evolvesFrom": null,
+  "evolutionChain": 110,
+  "captureRate": 120,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 217,
+  "name": "Ursaring",
+  "englishName": "Ursaring",
+  "category": "Pokémon Hibernant",
+  "types": [
+   "normal"
+  ],
+  "height": 1.8,
+  "weight": 125.8,
+  "stats": {
+   "hp": 90,
+   "attack": 130,
+   "defense": 75,
+   "specialAttack": 75,
+   "specialDefense": 75,
+   "speed": 55
+  },
+  "abilities": [
+   {
+    "name": "Cran",
+    "isHidden": false
+   },
+   {
+    "name": "Pied Véloce",
+    "isHidden": false
+   },
+   {
+    "name": "Tension",
+    "isHidden": true
+   }
+  ],
+  "description": "Il escalade les arbres avec brio. Si au sommet, il croise un Colossinge alors qu’il cherche des Baies, une querelle éclate inévitablement.",
+  "evolvesFrom": 216,
+  "evolutionChain": 110,
+  "captureRate": 60,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 218,
+  "name": "Limagma",
+  "englishName": "Slugma",
+  "category": "Pokémon Lave",
+  "types": [
+   "fire"
+  ],
+  "height": 0.7,
+  "weight": 35.0,
+  "stats": {
+   "hp": 40,
+   "attack": 40,
+   "defense": 40,
+   "specialAttack": 70,
+   "specialDefense": 40,
+   "speed": 20
+  },
+  "abilities": [
+   {
+    "name": "Armumagma",
+    "isHidden": false
+   },
+   {
+    "name": "Corps Ardent",
+    "isHidden": false
+   },
+   {
+    "name": "Armurouillée",
+    "isHidden": true
+   }
+  ],
+  "description": "Il paraît qu’à la lointaine époque où les volcans étaient plus actifs, les Limagma étaient bien plus nombreux qu’aujourd’hui.",
+  "evolvesFrom": null,
+  "evolutionChain": 111,
+  "captureRate": 190,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 219,
+  "name": "Volcaropod",
+  "englishName": "Magcargo",
+  "category": "Pokémon Lave",
+  "types": [
+   "fire",
+   "rock"
+  ],
+  "height": 0.8,
+  "weight": 55.0,
+  "stats": {
+   "hp": 60,
+   "attack": 50,
+   "defense": 120,
+   "specialAttack": 90,
+   "specialDefense": 80,
+   "speed": 30
+  },
+  "abilities": [
+   {
+    "name": "Armumagma",
+    "isHidden": false
+   },
+   {
+    "name": "Corps Ardent",
+    "isHidden": false
+   },
+   {
+    "name": "Armurouillée",
+    "isHidden": true
+   }
+  ],
+  "description": "Selon une légende, une prolifération soudaine de Volcaropod sauvages serait le signe annonciateur d’une éruption volcanique.",
+  "evolvesFrom": 218,
+  "evolutionChain": 111,
+  "captureRate": 75,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 220,
+  "name": "Marcacrin",
+  "englishName": "Swinub",
+  "category": "Pokémon Cochon",
+  "types": [
+   "ice",
+   "ground"
+  ],
+  "height": 0.4,
+  "weight": 6.5,
+  "stats": {
+   "hp": 50,
+   "attack": 50,
+   "defense": 40,
+   "specialAttack": 30,
+   "specialDefense": 30,
+   "speed": 50
+  },
+  "abilities": [
+   {
+    "name": "Benêt",
+    "isHidden": false
+   },
+   {
+    "name": "Rideau Neige",
+    "isHidden": false
+   },
+   {
+    "name": "Isograisse",
+    "isHidden": true
+   }
+  ],
+  "description": "Il fouille le sol avec sa truffe à la recherche de nourriture et découvre parfois des sources chaudes.",
+  "evolvesFrom": null,
+  "evolutionChain": 112,
+  "captureRate": 225,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 221,
+  "name": "Cochignon",
+  "englishName": "Piloswine",
+  "category": "Pokémon Porc",
+  "types": [
+   "ice",
+   "ground"
+  ],
+  "height": 1.1,
+  "weight": 55.8,
+  "stats": {
+   "hp": 100,
+   "attack": 100,
+   "defense": 80,
+   "specialAttack": 60,
+   "specialDefense": 60,
+   "speed": 50
+  },
+  "abilities": [
+   {
+    "name": "Benêt",
+    "isHidden": false
+   },
+   {
+    "name": "Rideau Neige",
+    "isHidden": false
+   },
+   {
+    "name": "Isograisse",
+    "isHidden": true
+   }
+  ],
+  "description": "Ses longs poils masquent ses yeux et l’empêchent de voir. Cela peut le pousser à charger plusieurs fois d’affilée.",
+  "evolvesFrom": 220,
+  "evolutionChain": 112,
+  "captureRate": 75,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 222,
+  "name": "Corayon",
+  "englishName": "Corsola",
+  "category": "Pokémon Corail",
+  "types": [
+   "water",
+   "rock"
+  ],
+  "height": 0.6,
+  "weight": 5.0,
+  "stats": {
+   "hp": 65,
+   "attack": 55,
+   "defense": 95,
+   "specialAttack": 65,
+   "specialDefense": 95,
+   "speed": 35
+  },
+  "abilities": [
+   {
+    "name": "Agitation",
+    "isHidden": false
+   },
+   {
+    "name": "Médic Nature",
+    "isHidden": false
+   },
+   {
+    "name": "Régé-Force",
+    "isHidden": true
+   }
+  ],
+  "description": "On en trouve beaucoup dans les mers claires du sud. Il ne peut pas vivre en eaux polluées.",
+  "evolvesFrom": null,
+  "evolutionChain": 113,
+  "captureRate": 60,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 223,
+  "name": "Rémoraid",
+  "englishName": "Remoraid",
+  "category": "Pokémon Jet",
+  "types": [
+   "water"
+  ],
+  "height": 0.6,
+  "weight": 12.0,
+  "stats": {
+   "hp": 35,
+   "attack": 65,
+   "defense": 35,
+   "specialAttack": 65,
+   "specialDefense": 35,
+   "speed": 65
+  },
+  "abilities": [
+   {
+    "name": "Agitation",
+    "isHidden": false
+   },
+   {
+    "name": "Sniper",
+    "isHidden": false
+   },
+   {
+    "name": "Lunatique",
+    "isHidden": true
+   }
+  ],
+  "description": "Ce Pokémon crache de l’eau avec une extrême précision. Il profite de cette aptitude pour décrocher les Cheniti suspendus aux arbres afin de les capturer.",
+  "evolvesFrom": null,
+  "evolutionChain": 114,
+  "captureRate": 190,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 224,
+  "name": "Octillery",
+  "englishName": "Octillery",
+  "category": "Pokémon Jet",
+  "types": [
+   "water"
+  ],
+  "height": 0.9,
+  "weight": 28.5,
+  "stats": {
+   "hp": 75,
+   "attack": 105,
+   "defense": 75,
+   "specialAttack": 105,
+   "specialDefense": 75,
+   "speed": 45
+  },
+  "abilities": [
+   {
+    "name": "Ventouse",
+    "isHidden": false
+   },
+   {
+    "name": "Sniper",
+    "isHidden": false
+   },
+   {
+    "name": "Lunatique",
+    "isHidden": true
+   }
+  ],
+  "description": "Bien qu’ils aient la même capacité à cracher de l’eau, je n’ai réalisé que tardivement que ce Pokémon est l’évolution de Rémoraid, tant ils sont dissemblables.",
+  "evolvesFrom": 223,
+  "evolutionChain": 114,
+  "captureRate": 75,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 225,
+  "name": "Cadoizo",
+  "englishName": "Delibird",
+  "category": "Pokémon Livraison",
+  "types": [
+   "ice",
+   "flying"
+  ],
+  "height": 0.9,
+  "weight": 16.0,
+  "stats": {
+   "hp": 45,
+   "attack": 55,
+   "defense": 45,
+   "specialAttack": 65,
+   "specialDefense": 45,
+   "speed": 75
+  },
+  "abilities": [
+   {
+    "name": "Esprit Vital",
+    "isHidden": false
+   },
+   {
+    "name": "Agitation",
+    "isHidden": false
+   },
+   {
+    "name": "Insomnia",
+    "isHidden": true
+   }
+  ],
+  "description": "Il enveloppe sa nourriture dans sa queue pour la transporter et partage volontiers ses victuailles avec les victimes d’accidents en montagne.",
+  "evolvesFrom": null,
+  "evolutionChain": 115,
+  "captureRate": 45,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 226,
+  "name": "Démanta",
+  "englishName": "Mantine",
+  "category": "Pokémon Cervolant",
+  "types": [
+   "water",
+   "flying"
+  ],
+  "height": 2.1,
+  "weight": 220.0,
+  "stats": {
+   "hp": 85,
+   "attack": 40,
+   "defense": 70,
+   "specialAttack": 80,
+   "specialDefense": 140,
+   "speed": 70
+  },
+  "abilities": [
+   {
+    "name": "Glissade",
+    "isHidden": false
+   },
+   {
+    "name": "Absorbe-Eau",
+    "isHidden": false
+   },
+   {
+    "name": "Ignifu-Voile",
+    "isHidden": true
+   }
+  ],
+  "description": "Un Pokémon d’un naturel calme, qui nage avec joliesse. Lorsqu’il accélère, il lui arrive de bondir hors de l’eau, ce qui lui vaut d’être souvent assimilé à un Pokémon oiseau.",
+  "evolvesFrom": 458,
+  "evolutionChain": 116,
+  "captureRate": 25,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 227,
+  "name": "Airmure",
+  "englishName": "Skarmory",
+  "category": "Pokémon Armoiseau",
+  "types": [
+   "steel",
+   "flying"
+  ],
+  "height": 1.7,
+  "weight": 50.5,
+  "stats": {
+   "hp": 65,
+   "attack": 80,
+   "defense": 140,
+   "specialAttack": 40,
+   "specialDefense": 70,
+   "speed": 70
+  },
+  "abilities": [
+   {
+    "name": "Regard Vif",
+    "isHidden": false
+   },
+   {
+    "name": "Fermeté",
+    "isHidden": false
+   },
+   {
+    "name": "Armurouillée",
+    "isHidden": true
+   }
+  ],
+  "description": "Comme il fait son nid dans les ronces, les plumes de ses petits s’endurcissent à force d’être sans cesse abîmées.",
+  "evolvesFrom": null,
+  "evolutionChain": 117,
+  "captureRate": 25,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 228,
+  "name": "Malosse",
+  "englishName": "Houndour",
+  "category": "Pokémon Sombre",
+  "types": [
+   "dark",
+   "fire"
+  ],
+  "height": 0.6,
+  "weight": 10.8,
+  "stats": {
+   "hp": 45,
+   "attack": 60,
+   "defense": 30,
+   "specialAttack": 80,
+   "specialDefense": 50,
+   "speed": 65
+  },
+  "abilities": [
+   {
+    "name": "Matinal",
+    "isHidden": false
+   },
+   {
+    "name": "Torche",
+    "isHidden": false
+   },
+   {
+    "name": "Tension",
+    "isHidden": true
+   }
+  ],
+  "description": "À l’aube, ils poussent des hurlements sinistres qui résonnent aux alentours pour annoncer qu’ils contrôlent le territoire.",
+  "evolvesFrom": null,
+  "evolutionChain": 118,
+  "captureRate": 120,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 229,
+  "name": "Démolosse",
+  "englishName": "Houndoom",
+  "category": "Pokémon Sombre",
+  "types": [
+   "dark",
+   "fire"
+  ],
+  "height": 1.4,
+  "weight": 35.0,
+  "stats": {
+   "hp": 75,
+   "attack": 90,
+   "defense": 50,
+   "specialAttack": 110,
+   "specialDefense": 80,
+   "speed": 95
+  },
+  "abilities": [
+   {
+    "name": "Matinal",
+    "isHidden": false
+   },
+   {
+    "name": "Torche",
+    "isHidden": false
+   },
+   {
+    "name": "Tension",
+    "isHidden": true
+   }
+  ],
+  "description": "Quand il est en colère, il crache des flammes qui contiennent des toxines dont les brûlures provoquent une douleur permanente.",
+  "evolvesFrom": 228,
+  "evolutionChain": 118,
+  "captureRate": 45,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 230,
+  "name": "Hyporoi",
+  "englishName": "Kingdra",
+  "category": "Pokémon Dragon",
+  "types": [
+   "water",
+   "dragon"
+  ],
+  "height": 1.8,
+  "weight": 152.0,
+  "stats": {
+   "hp": 75,
+   "attack": 95,
+   "defense": 95,
+   "specialAttack": 95,
+   "specialDefense": 95,
+   "speed": 85
+  },
+  "abilities": [
+   {
+    "name": "Glissade",
+    "isHidden": false
+   },
+   {
+    "name": "Sniper",
+    "isHidden": false
+   },
+   {
+    "name": "Moiteur",
+    "isHidden": true
+   }
+  ],
+  "description": "On dit qu’il emmagasine de l’énergie en dormant au plus profond des océans, là où nul autre être vivant ne peut s’aventurer.",
+  "evolvesFrom": 117,
+  "evolutionChain": 54,
+  "captureRate": 45,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 231,
+  "name": "Phanpy",
+  "englishName": "Phanpy",
+  "category": "Pokémon Long-Nez",
+  "types": [
+   "ground"
+  ],
+  "height": 0.5,
+  "weight": 33.5,
+  "stats": {
+   "hp": 90,
+   "attack": 60,
+   "defense": 60,
+   "specialAttack": 40,
+   "specialDefense": 40,
+   "speed": 40
+  },
+  "abilities": [
+   {
+    "name": "Ramassage",
+    "isHidden": false
+   },
+   {
+    "name": "Voile Sable",
+    "isHidden": true
+   }
+  ],
+  "description": "Ce Pokémon est beaucoup plus fort qu’il n’y paraît. Il peut casser le bras d’une personne d’un simple mouvement de trompe.",
+  "evolvesFrom": null,
+  "evolutionChain": 119,
+  "captureRate": 120,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 232,
+  "name": "Donphan",
+  "englishName": "Donphan",
+  "category": "Pokémon Armure",
+  "types": [
+   "ground"
+  ],
+  "height": 1.1,
+  "weight": 120.0,
+  "stats": {
+   "hp": 90,
+   "attack": 120,
+   "defense": 120,
+   "specialAttack": 60,
+   "specialDefense": 60,
+   "speed": 50
+  },
+  "abilities": [
+   {
+    "name": "Fermeté",
+    "isHidden": false
+   },
+   {
+    "name": "Voile Sable",
+    "isHidden": true
+   }
+  ],
+  "description": "Ce Pokémon est d’un naturel calme. Cependant, lorsqu’on le provoque, il se met en boule et charge en roulant.",
+  "evolvesFrom": 231,
+  "evolutionChain": 119,
+  "captureRate": 60,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 233,
+  "name": "Porygon2",
+  "englishName": "Porygon2",
+  "category": "Pokémon Virtuel",
+  "types": [
+   "normal"
+  ],
+  "height": 0.6,
+  "weight": 32.5,
+  "stats": {
+   "hp": 85,
+   "attack": 80,
+   "defense": 90,
+   "specialAttack": 105,
+   "specialDefense": 95,
+   "speed": 60
+  },
+  "abilities": [
+   {
+    "name": "Calque",
+    "isHidden": false
+   },
+   {
+    "name": "Télécharge",
+    "isHidden": false
+   },
+   {
+    "name": "Analyste",
+    "isHidden": true
+   }
+  ],
+  "description": "Cette version améliorée de Porygon a été créée pour le développement planétaire, mais elle ne peut toujours pas voler.",
+  "evolvesFrom": 137,
+  "evolutionChain": 68,
+  "captureRate": 45,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 234,
+  "name": "Cerfrousse",
+  "englishName": "Stantler",
+  "category": "Pokémon Maxi Corne",
+  "types": [
+   "normal"
+  ],
+  "height": 1.4,
+  "weight": 71.2,
+  "stats": {
+   "hp": 73,
+   "attack": 95,
+   "defense": 62,
+   "specialAttack": 85,
+   "specialDefense": 65,
+   "speed": 85
+  },
+  "abilities": [
+   {
+    "name": "Intimidation",
+    "isHidden": false
+   },
+   {
+    "name": "Fouille",
+    "isHidden": false
+   },
+   {
+    "name": "Herbivore",
+    "isHidden": true
+   }
+  ],
+  "description": "On dit qu’il était autrefois plus puissant et même capable d’évoluer, car il avait davantage de rivaux.",
+  "evolvesFrom": null,
+  "evolutionChain": 120,
+  "captureRate": 45,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 235,
+  "name": "Queulorior",
+  "englishName": "Smeargle",
+  "category": "Pokémon Peintre",
+  "types": [
+   "normal"
+  ],
+  "height": 1.2,
+  "weight": 58.0,
+  "stats": {
+   "hp": 55,
+   "attack": 20,
+   "defense": 35,
+   "specialAttack": 20,
+   "specialDefense": 45,
+   "speed": 75
+  },
+  "abilities": [
+   {
+    "name": "Tempo Perso",
+    "isHidden": false
+   },
+   {
+    "name": "Technicien",
+    "isHidden": false
+   },
+   {
+    "name": "Lunatique",
+    "isHidden": true
+   }
+  ],
+  "description": "La couleur du mystérieux fluide sécrété par le bout de sa queue varie selon chaque individu.",
+  "evolvesFrom": null,
+  "evolutionChain": 121,
+  "captureRate": 45,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 236,
+  "name": "Debugant",
+  "englishName": "Tyrogue",
+  "category": "Pokémon Bagarreur",
+  "types": [
+   "fighting"
+  ],
+  "height": 0.7,
+  "weight": 21.0,
+  "stats": {
+   "hp": 35,
+   "attack": 35,
+   "defense": 35,
+   "specialAttack": 35,
+   "specialDefense": 35,
+   "speed": 35
+  },
+  "abilities": [
+   {
+    "name": "Cran",
+    "isHidden": false
+   },
+   {
+    "name": "Impassible",
+    "isHidden": false
+   },
+   {
+    "name": "Esprit Vital",
+    "isHidden": true
+   }
+  ],
+  "description": "Son désir de devenir toujours plus fort le pousse à entraîner son corps sans relâche et à défier tout ce qui bouge.",
+  "evolvesFrom": null,
+  "evolutionChain": 47,
+  "captureRate": 75,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 237,
+  "name": "Kapoera",
+  "englishName": "Hitmontop",
+  "category": "Pokémon Poirier",
+  "types": [
+   "fighting"
+  ],
+  "height": 1.4,
+  "weight": 48.0,
+  "stats": {
+   "hp": 50,
+   "attack": 95,
+   "defense": 95,
+   "specialAttack": 35,
+   "specialDefense": 110,
+   "speed": 70
+  },
+  "abilities": [
+   {
+    "name": "Intimidation",
+    "isHidden": false
+   },
+   {
+    "name": "Technicien",
+    "isHidden": false
+   },
+   {
+    "name": "Impassible",
+    "isHidden": true
+   }
+  ],
+  "description": "Il assène de gracieux coups de pied tout en tournoyant sur sa corne. Cette dernière continue de pousser tout au long de sa vie.",
+  "evolvesFrom": 236,
+  "evolutionChain": 47,
+  "captureRate": 45,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 238,
+  "name": "Lippouti",
+  "englishName": "Smoochum",
+  "category": "Pokémon Bisou",
+  "types": [
+   "ice",
+   "psychic"
+  ],
+  "height": 0.4,
+  "weight": 6.0,
+  "stats": {
+   "hp": 45,
+   "attack": 30,
+   "defense": 15,
+   "specialAttack": 85,
+   "specialDefense": 65,
+   "speed": 65
+  },
+  "abilities": [
+   {
+    "name": "Benêt",
+    "isHidden": false
+   },
+   {
+    "name": "Prédiction",
+    "isHidden": false
+   },
+   {
+    "name": "Hydratation",
+    "isHidden": true
+   }
+  ],
+  "description": "Ce Pokémon touche à tout du bout de ses lèvres. Celles-ci gardent en mémoire ce qui lui a plu et ce qui lui a déplu.",
+  "evolvesFrom": null,
+  "evolutionChain": 59,
+  "captureRate": 45,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 239,
+  "name": "Élekid",
+  "englishName": "Elekid",
+  "category": "Pokémon Électrique",
+  "types": [
+   "electric"
+  ],
+  "height": 0.6,
+  "weight": 23.5,
+  "stats": {
+   "hp": 45,
+   "attack": 63,
+   "defense": 37,
+   "specialAttack": 65,
+   "specialDefense": 55,
+   "speed": 95
+  },
+  "abilities": [
+   {
+    "name": "Statik",
+    "isHidden": false
+   },
+   {
+    "name": "Esprit Vital",
+    "isHidden": true
+   }
+  ],
+  "description": "Il fait pivoter ses bras pour générer de l’électricité, mais comme il se fatigue vite, il ne peut en stocker qu’une petite quantité.",
+  "evolvesFrom": null,
+  "evolutionChain": 60,
+  "captureRate": 45,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 240,
+  "name": "Magby",
+  "englishName": "Magby",
+  "category": "Pokémon Charbon",
+  "types": [
+   "fire"
+  ],
+  "height": 0.7,
+  "weight": 21.4,
+  "stats": {
+   "hp": 45,
+   "attack": 75,
+   "defense": 37,
+   "specialAttack": 70,
+   "specialDefense": 55,
+   "speed": 83
+  },
+  "abilities": [
+   {
+    "name": "Corps Ardent",
+    "isHidden": false
+   },
+   {
+    "name": "Esprit Vital",
+    "isHidden": true
+   }
+  ],
+  "description": "Du sang comparable à du magma coule dans ses veines. La température de son corps peut ainsi atteindre les 600 °C.",
+  "evolvesFrom": null,
+  "evolutionChain": 61,
+  "captureRate": 45,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 241,
+  "name": "Écrémeuh",
+  "englishName": "Miltank",
+  "category": "Pokémon Vachalait",
+  "types": [
+   "normal"
+  ],
+  "height": 1.2,
+  "weight": 75.5,
+  "stats": {
+   "hp": 95,
+   "attack": 80,
+   "defense": 105,
+   "specialAttack": 40,
+   "specialDefense": 70,
+   "speed": 100
+  },
+  "abilities": [
+   {
+    "name": "Isograisse",
+    "isHidden": false
+   },
+   {
+    "name": "Querelleur",
+    "isHidden": false
+   },
+   {
+    "name": "Herbivore",
+    "isHidden": true
+   }
+  ],
+  "description": "On dit que les enfants élevés au lait d’Écrémeuh deviennent des adultes en bonne santé et robustes.",
+  "evolvesFrom": null,
+  "evolutionChain": 122,
+  "captureRate": 45,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 242,
+  "name": "Leuphorie",
+  "englishName": "Blissey",
+  "category": "Pokémon Bonheur",
+  "types": [
+   "normal"
+  ],
+  "height": 1.5,
+  "weight": 46.8,
+  "stats": {
+   "hp": 255,
+   "attack": 10,
+   "defense": 10,
+   "specialAttack": 75,
+   "specialDefense": 135,
+   "speed": 55
+  },
+  "abilities": [
+   {
+    "name": "Médic Nature",
+    "isHidden": false
+   },
+   {
+    "name": "Sérénité",
+    "isHidden": false
+   },
+   {
+    "name": "Cœur Soin",
+    "isHidden": true
+   }
+  ],
+  "description": "Les œufs que pond Leuphorie sont un concentré de bonheur. Une bouchée de ces œufs suffit à faire sourire n’importe qui.",
+  "evolvesFrom": 113,
+  "evolutionChain": 51,
+  "captureRate": 30,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 243,
+  "name": "Raikou",
+  "englishName": "Raikou",
+  "category": "Pokémon Foudre",
+  "types": [
+   "electric"
+  ],
+  "height": 1.9,
+  "weight": 178.0,
+  "stats": {
+   "hp": 90,
+   "attack": 85,
+   "defense": 75,
+   "specialAttack": 115,
+   "specialDefense": 100,
+   "speed": 115
+  },
+  "abilities": [
+   {
+    "name": "Pression",
+    "isHidden": false
+   },
+   {
+    "name": "Attention",
+    "isHidden": true
+   }
+  ],
+  "description": "On dit qu’il est tombé avec la foudre. Les nuages sur son dos sont capables de lancer des éclairs.",
+  "evolvesFrom": null,
+  "evolutionChain": 123,
+  "captureRate": 3,
+  "isLegendary": true,
+  "isMythical": false
+ },
+ {
+  "id": 244,
+  "name": "Entei",
+  "englishName": "Entei",
+  "category": "Pokémon Volcan",
+  "types": [
+   "fire"
+  ],
+  "height": 2.1,
+  "weight": 198.0,
+  "stats": {
+   "hp": 115,
+   "attack": 115,
+   "defense": 85,
+   "specialAttack": 90,
+   "specialDefense": 75,
+   "speed": 100
+  },
+  "abilities": [
+   {
+    "name": "Pression",
+    "isHidden": false
+   },
+   {
+    "name": "Attention",
+    "isHidden": true
+   }
+  ],
+  "description": "On raconte qu’à chaque fois qu’il rugit, un volcan entre en éruption quelque part.",
+  "evolvesFrom": null,
+  "evolutionChain": 124,
+  "captureRate": 3,
+  "isLegendary": true,
+  "isMythical": false
+ },
+ {
+  "id": 245,
+  "name": "Suicune",
+  "englishName": "Suicune",
+  "category": "Pokémon Aurore",
+  "types": [
+   "water"
+  ],
+  "height": 2.0,
+  "weight": 187.0,
+  "stats": {
+   "hp": 100,
+   "attack": 75,
+   "defense": 115,
+   "specialAttack": 90,
+   "specialDefense": 115,
+   "speed": 85
+  },
+  "abilities": [
+   {
+    "name": "Pression",
+    "isHidden": false
+   },
+   {
+    "name": "Attention",
+    "isHidden": true
+   }
+  ],
+  "description": "Ce Pokémon parcourt le vaste monde pour purifier les eaux polluées. Il accompagne le vent du nord.",
+  "evolvesFrom": null,
+  "evolutionChain": 125,
+  "captureRate": 3,
+  "isLegendary": true,
+  "isMythical": false
+ },
+ {
+  "id": 246,
+  "name": "Embrylex",
+  "englishName": "Larvitar",
+  "category": "Pokémon Peaupierre",
+  "types": [
+   "rock",
+   "ground"
+  ],
+  "height": 0.6,
+  "weight": 72.0,
+  "stats": {
+   "hp": 50,
+   "attack": 64,
+   "defense": 50,
+   "specialAttack": 45,
+   "specialDefense": 50,
+   "speed": 41
+  },
+  "abilities": [
+   {
+    "name": "Cran",
+    "isHidden": false
+   },
+   {
+    "name": "Voile Sable",
+    "isHidden": true
+   }
+  ],
+  "description": "Il vit en se nourrissant de terre. Après avoir dévoré une montagne, il s’endort et entame sa croissance.",
+  "evolvesFrom": null,
+  "evolutionChain": 126,
+  "captureRate": 45,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 247,
+  "name": "Ymphect",
+  "englishName": "Pupitar",
+  "category": "Pokémon Carapadure",
+  "types": [
+   "rock",
+   "ground"
+  ],
+  "height": 1.2,
+  "weight": 152.0,
+  "stats": {
+   "hp": 70,
+   "attack": 84,
+   "defense": 70,
+   "specialAttack": 65,
+   "specialDefense": 70,
+   "speed": 51
+  },
+  "abilities": [
+   {
+    "name": "Mue",
+    "isHidden": false
+   }
+  ],
+  "description": "Son corps est dur comme la roche souterraine. Il file comme une fusée en expulsant des gaz comprimés.",
+  "evolvesFrom": 246,
+  "evolutionChain": 126,
+  "captureRate": 45,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 248,
+  "name": "Tyranocif",
+  "englishName": "Tyranitar",
+  "category": "Pokémon Armure",
+  "types": [
+   "rock",
+   "dark"
+  ],
+  "height": 2.0,
+  "weight": 202.0,
+  "stats": {
+   "hp": 100,
+   "attack": 134,
+   "defense": 110,
+   "specialAttack": 95,
+   "specialDefense": 100,
+   "speed": 61
+  },
+  "abilities": [
+   {
+    "name": "Sable Volant",
+    "isHidden": false
+   },
+   {
+    "name": "Tension",
+    "isHidden": true
+   }
+  ],
+  "description": "Lorsqu’il est déchaîné, les montagnes s’effondrent et les fleuves sont ensevelis. On doit alors redessiner les cartes.",
+  "evolvesFrom": 247,
+  "evolutionChain": 126,
+  "captureRate": 45,
+  "isLegendary": false,
+  "isMythical": false
+ },
+ {
+  "id": 249,
+  "name": "Lugia",
+  "englishName": "Lugia",
+  "category": "Pokémon Plongeon",
+  "types": [
+   "psychic",
+   "flying"
+  ],
+  "height": 5.2,
+  "weight": 216.0,
+  "stats": {
+   "hp": 106,
+   "attack": 90,
+   "defense": 130,
+   "specialAttack": 90,
+   "specialDefense": 154,
+   "speed": 110
+  },
+  "abilities": [
+   {
+    "name": "Pression",
+    "isHidden": false
+   },
+   {
+    "name": "Multiécaille",
+    "isHidden": true
+   }
+  ],
+  "description": "Il dort au fond d’une fosse sous-marine. On dit qu’il peut provoquer une tempête de quarante jours d’un battement d’ailes.",
+  "evolvesFrom": null,
+  "evolutionChain": 127,
+  "captureRate": 3,
+  "isLegendary": true,
+  "isMythical": false
+ },
+ {
+  "id": 250,
+  "name": "Ho-Oh",
+  "englishName": "Ho-Oh",
+  "category": "Pokémon Arcenciel",
+  "types": [
+   "fire",
+   "flying"
+  ],
+  "height": 3.8,
+  "weight": 199.0,
+  "stats": {
+   "hp": 106,
+   "attack": 130,
+   "defense": 90,
+   "specialAttack": 110,
+   "specialDefense": 154,
+   "speed": 90
+  },
+  "abilities": [
+   {
+    "name": "Pression",
+    "isHidden": false
+   },
+   {
+    "name": "Régé-Force",
+    "isHidden": true
+   }
+  ],
+  "description": "Ses ailes arborent sept couleurs différentes. On dit que le voir est promesse de bonheur éternel.",
+  "evolvesFrom": null,
+  "evolutionChain": 128,
+  "captureRate": 3,
+  "isLegendary": true,
+  "isMythical": false
+ },
+ {
+  "id": 251,
+  "name": "Celebi",
+  "englishName": "Celebi",
+  "category": "Pokémon Temporel",
+  "types": [
+   "psychic",
+   "grass"
+  ],
+  "height": 0.6,
+  "weight": 5.0,
+  "stats": {
+   "hp": 100,
+   "attack": 100,
+   "defense": 100,
+   "specialAttack": 100,
+   "specialDefense": 100,
+   "speed": 100
+  },
+  "abilities": [
+   {
+    "name": "Médic Nature",
+    "isHidden": false
+   }
+  ],
+  "description": "Il a le pouvoir de voyager dans le temps. On dit qu’il n’apparaît qu’en temps de paix.",
+  "evolvesFrom": null,
+  "evolutionChain": 129,
+  "captureRate": 45,
+  "isLegendary": false,
+  "isMythical": true
  }
 ]

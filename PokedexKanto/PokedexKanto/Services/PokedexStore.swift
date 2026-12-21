@@ -24,6 +24,11 @@ final class PokedexStore {
 
     func pokemon(id: Int) -> Pokemon? { byID[id] }
 
+    func pokemon(in region: Region?) -> [Pokemon] {
+        guard let region else { return all }
+        return all.filter { $0.region == region }
+    }
+
     // MARK: Favoris & captures
 
     func isFavorite(_ pokemon: Pokemon) -> Bool { favorites.contains(pokemon.id) }
@@ -41,7 +46,7 @@ final class PokedexStore {
 
     // MARK: Évolutions
 
-    /// Les stades d'évolution de la famille du Pokémon (limités aux 151 de Kanto).
+    /// Les stades d'évolution de la famille du Pokémon (limités aux Pokémon présents dans l'app).
     /// Exemple : [[Évoli], [Aquali, Voltali, Pyroli]].
     func evolutionStages(of pokemon: Pokemon) -> [[Pokemon]] {
         let family = all.filter { $0.evolutionChain == pokemon.evolutionChain }

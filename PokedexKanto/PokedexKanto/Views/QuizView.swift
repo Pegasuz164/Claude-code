@@ -4,6 +4,7 @@ import SwiftUI
 struct QuizView: View {
     @Environment(PokedexStore.self) private var store
     @AppStorage("quizBestStreak") private var bestStreak = 0
+    @AppStorage("quizRegion") private var regionID = "all"
 
     @State private var answer: Pokemon?
     @State private var choices: [Pokemon] = []
@@ -13,6 +14,7 @@ struct QuizView: View {
     @State private var played = 0
 
     private var revealed: Bool { picked != nil }
+    private var region: Region? { Region(rawValue: regionID) }
 
     var body: some View {
         NavigationStack {
@@ -86,6 +88,21 @@ struct QuizView: View {
                 .padding()
             }
             .navigationTitle("Qui est-ce ?")
+            .toolbar {
+                ToolbarItem(placement: .topBarTrailing) {
+                    Menu {
+                        Picker("Région", selection: $regionID) {
+                            Text("Toutes les régions").tag("all")
+                            ForEach(Region.allCases) { Text($0.name).tag($0.rawValue) }
+                        }
+                    } label: {
+                        Label(region?.name ?? "Toutes", systemImage: "map")
+                    }
+                }
+            }
+            .onChange(of: regionID) {
+                withAnimation { newRound() }
+            }
             .navigationDestination(for: Pokemon.self) { PokemonDetailView(pokemon: $0) }
             .onAppear { if answer == nil { newRound() } }
             .sensoryFeedback(trigger: picked) { _, newValue in
@@ -132,7 +149,7 @@ struct QuizView: View {
     }
 
     private func newRound() {
-        let pool = store.all.shuffled()
+        let pool = store.pokemon(in: region).shuffled()
         guard let first = pool.first else { return }
         answer = first
         choices = Array(pool.prefix(4)).shuffled()

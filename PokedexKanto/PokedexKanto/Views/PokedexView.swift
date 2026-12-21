@@ -5,6 +5,7 @@ struct PokedexView: View {
 
     @State private var searchText = ""
     @State private var selectedType: PokemonType?
+    @State private var region: Region?
     @State private var sort: Sort = .number
     @State private var onlyFavorites = false
     @State private var onlyMissing = false
@@ -19,7 +20,7 @@ struct PokedexView: View {
     }
 
     private var results: [Pokemon] {
-        var list = store.all
+        var list = store.pokemon(in: region)
         if let selectedType {
             list = list.filter { $0.types.contains(selectedType) }
         }
@@ -54,6 +55,13 @@ struct PokedexView: View {
         NavigationStack {
             ScrollView {
                 VStack(spacing: 12) {
+                    Picker("Région", selection: $region.animation(.snappy)) {
+                        Text("Toutes").tag(Region?.none)
+                        ForEach(Region.allCases) { Text($0.name).tag(Optional($0)) }
+                    }
+                    .pickerStyle(.segmented)
+                    .padding(.horizontal)
+
                     TypeFilterBar(selection: $selectedType)
 
                     if results.isEmpty {
@@ -74,7 +82,7 @@ struct PokedexView: View {
                 .animation(.snappy, value: results)
             }
             .background(Color(.systemGroupedBackground))
-            .navigationTitle("Pokédex de Kanto")
+            .navigationTitle(region.map { "Pokédex de \($0.name)" } ?? "Pokédex")
             .searchable(text: $searchText, prompt: "Nom ou numéro (ex : Pikachu, 25)")
             .toolbar {
                 ToolbarItem(placement: .topBarTrailing) {
@@ -90,7 +98,7 @@ struct PokedexView: View {
                     }
                 }
                 ToolbarItem(placement: .topBarLeading) {
-                    if let random = store.all.randomElement() {
+                    if let random = store.pokemon(in: region).randomElement() {
                         NavigationLink(value: random) {
                             Image(systemName: "dice")
                         }
